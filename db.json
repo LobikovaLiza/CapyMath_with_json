@@ -1,0 +1,4054 @@
+{
+  "Teachers": [
+    {
+      "id": "1",
+      "email": "capybara1@gmail.com",
+      "name": "Валентина Павловна",
+      "password": "$2b$10$MbogTKjJ2Q/DID0rARgjc.4txCS2E0je0KqOq2wIBLvUY.lBHmTD2",
+      "role": "teacher",
+      "avatar": "achievement_12.jpg"
+    },
+    {
+      "id": "a903",
+      "email": "capybara4@gmail.com",
+      "name": "Ольга Олеговна",
+      "password": "$2b$10$RqEeoZ1d7w/yI5l85sanxuUrz0xRqJxa0Yl7DVMQdQJh70lYHmPo6",
+      "role": "teacher",
+      "avatar": "achievement_11.jpg"
+    },
+    {
+      "id": "00ef",
+      "email": "capybara11@gmail.com",
+      "name": "Елена Павловна",
+      "password": "$2b$10$dn3z8VNwlQGDH8sFvInMTeq3ZozLU4QW1Vp5cXPn6Uu0k/Adjo/vC",
+      "role": "teacher",
+      "avatar": "base.jpg"
+    }
+  ],
+  "Students": [
+    {
+      "id": "1",
+      "email": "capybara0@gmail.com",
+      "name": "Юлия",
+      "password": "$2b$10$RqEeoZ1d7w/yI5l85sanxuUrz0xRqJxa0Yl7DVMQdQJh70lYHmPo6",
+      "role": "student",
+      "rang": "L",
+      "cheack": 2816,
+      "weekly_cheack": 0,
+      "avatar": "achievement_1.jpg",
+      "achievements": [
+        "4",
+        "1"
+      ]
+    },
+    {
+      "id": "4d36",
+      "name": "Паша",
+      "email": "capybara2@gmail.com",
+      "password": "$2b$10$RqEeoZ1d7w/yI5l85sanxuUrz0xRqJxa0Yl7DVMQdQJh70lYHmPo6",
+      "role": "student",
+      "rang": "D",
+      "cheack": 1445,
+      "weekly_cheack": 0,
+      "avatar": "base.jpg",
+      "achievements": [
+        "2",
+        "6"
+      ]
+    },
+    {
+      "id": "1d65",
+      "email": "capybara3@gmail.com",
+      "name": "Лера",
+      "password": "$2b$10$RqEeoZ1d7w/yI5l85sanxuUrz0xRqJxa0Yl7DVMQdQJh70lYHmPo6",
+      "role": "student",
+      "rang": "E",
+      "cheack": 407,
+      "weekly_cheack": 0,
+      "avatar": "base.jpg",
+      "achievements": [
+        "1"
+      ]
+    },
+    {
+      "id": "1d655",
+      "email": "capybara5@gmail.com",
+      "name": "Миша М",
+      "password": "$2b$10$RqEeoZ1d7w/yI5l85sanxuUrz0xRqJxa0Yl7DVMQdQJh70lYHmPo6",
+      "role": "student",
+      "rang": "D",
+      "cheack": 1243,
+      "weekly_cheack": 0,
+      "avatar": "base.jpg",
+      "achievements": []
+    },
+    {
+      "id": "1d656",
+      "email": "capybara6@gmail.com",
+      "name": "Анна",
+      "password": "$2b$10$RqEeoZ1d7w/yI5l85sanxuUrz0xRqJxa0Yl7DVMQdQJh70lYHmPo6",
+      "role": "student",
+      "rang": "E",
+      "cheack": 430,
+      "weekly_cheack": 0,
+      "avatar": "base.jpg",
+      "achievements": []
+    },
+    {
+      "id": "1d657",
+      "email": "capybara7@gmail.com",
+      "name": "Миша П",
+      "password": "$2b$10$RqEeoZ1d7w/yI5l85sanxuUrz0xRqJxa0Yl7DVMQdQJh70lYHmPo6",
+      "role": "student",
+      "rang": "F",
+      "cheack": 330,
+      "weekly_cheack": 0,
+      "avatar": "base.jpg",
+      "achievements": []
+    },
+    {
+      "id": "1d658",
+      "email": "capybara8@gmail.com",
+      "name": "Дарья",
+      "password": "$2b$10$RqEeoZ1d7w/yI5l85sanxuUrz0xRqJxa0Yl7DVMQdQJh70lYHmPo6",
+      "role": "student",
+      "rang": "E",
+      "cheack": 550,
+      "weekly_cheack": 0,
+      "avatar": "base.jpg",
+      "achievements": []
+    },
+    {
+      "id": "1d659",
+      "email": "capybara9@gmail.com",
+      "name": "Юра",
+      "password": "$2b$10$RqEeoZ1d7w/yI5l85sanxuUrz0xRqJxa0Yl7DVMQdQJh70lYHmPo6",
+      "role": "student",
+      "rang": "B",
+      "cheack": 30,
+      "weekly_cheack": 0,
+      "avatar": "base.jpg",
+      "achievements": []
+    },
+    {
+      "id": "1d6510",
+      "email": "capybara10@gmail.com",
+      "name": "Яна",
+      "password": "$2b$10$RqEeoZ1d7w/yI5l85sanxuUrz0xRqJxa0Yl7DVMQdQJh70lYHmPo6",
+      "role": "student",
+      "rang": "F",
+      "cheack": 490,
+      "weekly_cheack": 0,
+      "avatar": "base.jpg",
+      "achievements": []
+    }
+  ],
+  "Grades": [
+    {
+      "id": "5dbf",
+      "id_chapter": "1",
+      "difficulty": "1",
+      "var": null,
+      "id_year": "3224",
+      "id_student": "1",
+      "grade": 10
+    },
+    {
+      "id": "82f4",
+      "id_chapter": "1",
+      "difficulty": "1",
+      "var": null,
+      "id_year": "3221",
+      "id_student": "1",
+      "grade": 10
+    },
+    {
+      "id": "d6b2",
+      "id_chapter": null,
+      "difficulty": null,
+      "var": 1,
+      "id_year": "3221",
+      "id_student": "1d65",
+      "grade": 10
+    },
+    {
+      "id": "d6b33543555453",
+      "id_chapter": "1",
+      "difficulty": "1",
+      "var": null,
+      "id_year": "3221",
+      "id_student": "1d65",
+      "grade": 10
+    },
+    {
+      "id": "2cfc",
+      "id_chapter": "1",
+      "difficulty": "1",
+      "var": null,
+      "id_year": "3224",
+      "id_student": "1d65",
+      "grade": 10
+    },
+    {
+      "id": "8c2f",
+      "id_chapter": "1",
+      "difficulty": "1",
+      "var": null,
+      "id_year": "3222",
+      "id_student": "1d65",
+      "grade": 10
+    },
+    {
+      "id": "b0ac",
+      "id_chapter": "1",
+      "difficulty": "1",
+      "id_year": "3226",
+      "id_student": "1d65",
+      "grade": 10
+    },
+    {
+      "id": "74fc4fa1-5f32-4db6-a1ff-a8a94d6a95b1",
+      "id_chapter": "1",
+      "difficulty": "2",
+      "var": null,
+      "id_year": "3221",
+      "id_student": "1d65",
+      "grade": 10
+    },
+    {
+      "id": "a2bf5217-bdf2-4b2f-b2b2-b0fa0942f7a6",
+      "id_chapter": "1",
+      "difficulty": "2",
+      "var": null,
+      "id_year": "3224",
+      "id_student": "1d65",
+      "grade": 10
+    },
+    {
+      "id": "a0d5a3f7-4a92-4862-a2b1-eca6739b262a",
+      "id_chapter": "1",
+      "difficulty": "2",
+      "var": null,
+      "id_year": "3222",
+      "id_student": "1d65",
+      "grade": 10
+    },
+    {
+      "id": "1593e128-9919-4f37-82a6-b797a98d683e",
+      "id_chapter": "1",
+      "difficulty": "2",
+      "var": null,
+      "id_year": "3226",
+      "id_student": "1d65",
+      "grade": 10
+    },
+    {
+      "id": "07805d13-d4ea-46f2-962e-f5e7000c3b9a",
+      "id_chapter": "1",
+      "difficulty": "3",
+      "var": null,
+      "id_year": "3221",
+      "id_student": "1d65",
+      "grade": 10
+    },
+    {
+      "id": "02b460e6-8944-4aaa-a9db-256a5d877099",
+      "id_chapter": "1",
+      "difficulty": "3",
+      "var": null,
+      "id_year": "3224",
+      "id_student": "1d65",
+      "grade": 10
+    },
+    {
+      "id": "70b3b997-b8fa-46dc-9a43-2ab2001f6152",
+      "id_chapter": "1",
+      "difficulty": "3",
+      "var": null,
+      "id_year": "3222",
+      "id_student": "1d65",
+      "grade": 10
+    },
+    {
+      "id": "19f9df6e-90f9-4854-a7c2-22181df68e0a",
+      "id_chapter": "1",
+      "difficulty": "3",
+      "var": null,
+      "id_year": "3226",
+      "id_student": "1d65",
+      "grade": 10
+    },
+    {
+      "id": "d147d11a-8f6c-4c98-aad1-00c7e923e484",
+      "id_chapter": "1",
+      "difficulty": "4",
+      "var": null,
+      "id_year": "3221",
+      "id_student": "1d65",
+      "grade": 10
+    },
+    {
+      "id": "3a633fc9-c440-4e91-99f5-103029762d01",
+      "id_chapter": "1",
+      "difficulty": "4",
+      "var": null,
+      "id_year": "3224",
+      "id_student": "1d65",
+      "grade": 10
+    },
+    {
+      "id": "c2710bd0-af19-41f1-8d93-a77aa4a9d6f5",
+      "id_chapter": "1",
+      "difficulty": "4",
+      "var": null,
+      "id_year": "3222",
+      "id_student": "1d65",
+      "grade": 10
+    },
+    {
+      "id": "e9d9a023-3628-41ce-a828-bdc8c753de8a",
+      "id_chapter": "1",
+      "difficulty": "4",
+      "var": null,
+      "id_year": "3226",
+      "id_student": "1d65",
+      "grade": 10
+    },
+    {
+      "id": "43c1c18b-2d36-429d-9427-7dc1818e6097",
+      "id_chapter": "2",
+      "difficulty": "1",
+      "var": null,
+      "id_year": "3222",
+      "id_student": "1d65",
+      "grade": 10
+    },
+    {
+      "id": "52000763-6fac-49df-8afb-26b3f68874d8",
+      "id_chapter": "2",
+      "difficulty": "1",
+      "var": null,
+      "id_year": "3222",
+      "id_student": "1d65",
+      "grade": 10
+    },
+    {
+      "id": "87a4072d-4d37-4414-9584-be03a671dcc7",
+      "id_chapter": "2",
+      "difficulty": "1",
+      "var": null,
+      "id_year": "3221",
+      "id_student": "1d65",
+      "grade": 5
+    }
+  ],
+  "Groups": [
+    {
+      "id": "1",
+      "id_teacher": "1",
+      "id_student": [
+        "1",
+        "4d36",
+        "1d659",
+        "1d658",
+        "1d65"
+      ],
+      "name": "11 \"A\"",
+      "description": "так кр 21.05, до конца четверти решать 4-5 РТ на факультативе.\n\n1 задание доделать до конца недели, 2 до конца следующей недели",
+      "homeworks": [
+        {
+          "id": "34534",
+          "id_chapter": "1",
+          "difficulty": "1",
+          "id_year": "3224"
+        },
+        {
+          "id_chapter": "1",
+          "difficulty": "1",
+          "id_year": "3226"
+        }
+      ]
+    },
+    {
+      "id": "bdef",
+      "id_teacher": "1",
+      "id_student": [],
+      "name": "8 \"Б\"",
+      "description": "допустим что-то",
+      "homeworks": []
+    },
+    {
+      "id": "d1cf",
+      "id_teacher": "1",
+      "id_student": [],
+      "name": "6 \"A\"",
+      "description": "Повторить сложение отрицательных чисел",
+      "homeworks": []
+    },
+    {
+      "id": "30e8",
+      "id_teacher": "00ef",
+      "id_student": [
+        "1"
+      ],
+      "name": "Репетиторство (Юлия)",
+      "description": "Порешай тригонометрию за 2022 год ",
+      "homeworks": []
+    }
+  ],
+  "Chapters": [
+    {
+      "id": "1",
+      "name": "Алгебраические выражения и преобразования",
+      "section": "algebra"
+    },
+    {
+      "id": "2",
+      "name": "Логарифмы, тригонометрия, обратные функции",
+      "section": "algebra"
+    },
+    {
+      "id": "3",
+      "name": "Уравнения",
+      "section": "algebra"
+    },
+    {
+      "id": "4",
+      "name": "Неравенства",
+      "section": "algebra"
+    },
+    {
+      "id": "5",
+      "name": "Системы уравнений",
+      "section": "algebra"
+    },
+    {
+      "id": "6",
+      "name": "Текстовые задачи",
+      "section": "algebra"
+    },
+    {
+      "id": "7",
+      "name": "Методы решения (замена, подстановка и др.)",
+      "section": "algebra"
+    },
+    {
+      "id": "8",
+      "name": "Функции, графики, производная, экстремумы",
+      "section": "algebra"
+    },
+    {
+      "id": "9",
+      "name": "Прогрессии",
+      "section": "algebra"
+    },
+    {
+      "id": "10",
+      "name": "Теория чисел и делимость",
+      "section": "algebra"
+    },
+    {
+      "id": "11",
+      "name": "Планиметрия",
+      "section": "geometry"
+    },
+    {
+      "id": "12",
+      "name": "Стереометрия",
+      "section": "geometry"
+    }
+  ],
+  "YearTests": [
+    {
+      "id": "3221",
+      "type": "drt",
+      "year": "2022",
+      "number_options": 1
+    },
+    {
+      "id": "3224",
+      "type": "drt",
+      "year": "2023",
+      "number_options": 1
+    },
+    {
+      "id": "3222",
+      "type": "drt",
+      "year": "2025",
+      "number_options": 1
+    },
+    {
+      "id": "3226",
+      "type": "drt",
+      "year": "2026",
+      "number_options": 1
+    }
+  ],
+  "ChaptersGrade": [
+    {
+      "chapter_id": "2",
+      "student_id": "1",
+      "grade_for_lesson": 100,
+      "grade_for_lesson_given_all": 10,
+      "lessons_info": [
+        {
+          "id": "A",
+          "grade_for_level": 100,
+          "grade_for_level_given_all": 10
+        },
+        {
+          "id": "B",
+          "grade_for_level": 100,
+          "grade_for_level_given_all": 10
+        }
+      ],
+      "id": "e8f7"
+    },
+    {
+      "chapter_id": "3",
+      "student_id": "1",
+      "decided": false,
+      "grade_for_lesson": 5,
+      "grade_for_lesson_given_all": 5,
+      "lessons_info": [
+        {
+          "id": "A",
+          "grade_for_level": 10,
+          "grade_for_level_given_all": 10
+        },
+        {
+          "id": "B",
+          "grade_for_level": 25,
+          "grade_for_level_given_all": 10
+        }
+      ],
+      "id": "9702"
+    },
+    {
+      "id": "94b9",
+      "chapter_id": "1",
+      "student_id": "4d36",
+      "grade_for_lesson": 90,
+      "grade_for_lesson_given_all": 15,
+      "lessons_info": [
+        {
+          "id": "A",
+          "grade_for_level": 90,
+          "grade_for_level_given_all": 60
+        },
+        {
+          "id": "B",
+          "grade_for_level": 0,
+          "grade_for_level_given_all": 0
+        }
+      ]
+    },
+    {
+      "id": "6_1",
+      "chapter_id": "6",
+      "student_id": "1",
+      "grade_for_lesson": 50,
+      "grade_for_lesson_given_all": 10,
+      "lessons_info": [
+        {
+          "id": "A",
+          "grade_for_level": 0,
+          "grade_for_level_given_all": 0
+        },
+        {
+          "id": "B",
+          "grade_for_level": 0,
+          "grade_for_level_given_all": 0
+        }
+      ]
+    },
+    {
+      "id": "6_4d36",
+      "chapter_id": "6",
+      "student_id": "4d36",
+      "grade_for_lesson": 33,
+      "grade_for_lesson_given_all": 10,
+      "lessons_info": [
+        {
+          "id": "A",
+          "grade_for_level": 0,
+          "grade_for_level_given_all": 0
+        },
+        {
+          "id": "B",
+          "grade_for_level": 0,
+          "grade_for_level_given_all": 0
+        }
+      ]
+    },
+    {
+      "id": "1_1",
+      "chapter_id": "1",
+      "student_id": "1",
+      "grade_for_lesson": 10,
+      "grade_for_lesson_given_all": 3,
+      "lessons_info": [
+        {
+          "id": "A",
+          "grade_for_level": 10,
+          "grade_for_level_given_all": 5
+        },
+        {
+          "id": "B",
+          "grade_for_level": 0,
+          "grade_for_level_given_all": 0
+        }
+      ]
+    },
+    {
+      "id": "12_1",
+      "chapter_id": "12",
+      "student_id": "1",
+      "grade_for_lesson": 10,
+      "grade_for_lesson_given_all": 3,
+      "lessons_info": [
+        {
+          "id": "A",
+          "grade_for_level": 10,
+          "grade_for_level_given_all": 5
+        },
+        {
+          "id": "B",
+          "grade_for_level": 0,
+          "grade_for_level_given_all": 0
+        }
+      ]
+    },
+    {
+      "id": "12_1",
+      "chapter_id": "12",
+      "student_id": "1",
+      "grade_for_lesson": 10,
+      "grade_for_lesson_given_all": 3,
+      "lessons_info": [
+        {
+          "id": "A",
+          "grade_for_level": 10,
+          "grade_for_level_given_all": 5
+        },
+        {
+          "id": "B",
+          "grade_for_level": 0,
+          "grade_for_level_given_all": 0
+        }
+      ]
+    },
+    {
+      "id": "1_1d65",
+      "chapter_id": "1",
+      "student_id": "1d65",
+      "grade_for_lesson": 10,
+      "grade_for_lesson_given_all": 10,
+      "lessons_info": [
+        {
+          "id": "A",
+          "grade_for_level": 10,
+          "grade_for_level_given_all": 10
+        },
+        {
+          "id": "B",
+          "grade_for_level": 10,
+          "grade_for_level_given_all": 10
+        }
+      ]
+    },
+    {
+      "id": "2_1d65",
+      "chapter_id": "2",
+      "student_id": "1d65",
+      "grade_for_lesson": 8,
+      "grade_for_lesson_given_all": 1,
+      "lessons_info": [
+        {
+          "id": "A",
+          "grade_for_level": 8,
+          "grade_for_level_given_all": 2
+        },
+        {
+          "id": "B",
+          "grade_for_level": 0,
+          "grade_for_level_given_all": 0
+        }
+      ]
+    },
+    {
+      "id": "2_1d65",
+      "chapter_id": "2",
+      "student_id": "1d65",
+      "grade_for_lesson": 10,
+      "grade_for_lesson_given_all": 1,
+      "lessons_info": [
+        {
+          "id": "A",
+          "grade_for_level": 10,
+          "grade_for_level_given_all": 1
+        },
+        {
+          "id": "B",
+          "grade_for_level": 0,
+          "grade_for_level_given_all": 0
+        }
+      ]
+    }
+  ],
+  "YearsGrade": [
+    {
+      "id": "32е4",
+      "id_year": "3221",
+      "id_student": "1",
+      "grade_for_test": 31,
+      "grade_for_test_given_all": 31
+    },
+    {
+      "id": "f9ce",
+      "id_year": "3221",
+      "id_student": "1d65",
+      "grade_for_test": 31,
+      "grade_for_test_given_all": 31
+    }
+  ],
+  "Messages": [
+    {
+      "id": "cbc3",
+      "recipient_id": "4d36",
+      "recipient_role": "student",
+      "sender_id": "1",
+      "sender_name": "Capybara1",
+      "sender_role": "teacher",
+      "type": "new_homework"
+    },
+    {
+      "id": "ed1c",
+      "recipient_id": "4d36",
+      "recipient_role": "student",
+      "sender_id": "1",
+      "sender_name": "Capybara1",
+      "sender_role": "teacher",
+      "type": "new_homework"
+    },
+    {
+      "id": "ef65",
+      "recipient_id": "4d36",
+      "recipient_role": "student",
+      "sender_id": "1",
+      "sender_name": "Capybara1",
+      "sender_role": "teacher",
+      "type": "new_homework"
+    },
+    {
+      "id": "d27a",
+      "recipient_id": "4d36",
+      "recipient_role": "student",
+      "sender_id": "1",
+      "sender_name": "Capybara1",
+      "sender_role": "teacher",
+      "type": "new_homework"
+    },
+    {
+      "id": "5586",
+      "recipient_id": "00ef",
+      "recipient_role": "teacher",
+      "sender_id": "1",
+      "sender_name": "Юлия",
+      "sender_role": "student",
+      "type": "accept_to_join_the_group"
+    }
+  ],
+  "ForumMessages": [
+    {
+      "id": "54gg",
+      "id_user": "4d36",
+      "role_user": "student",
+      "is_anonim": false,
+      "type": "student_forum",
+      "name": "Как лучше обьяснять тригонометрию ученикам?1",
+      "description": "Как лучше всего преподнести тему тригонометрию ученикам?",
+      "like": [
+        "1_student",
+        "1d656_student"
+      ],
+      "dislike": [
+        "1_teacher"
+      ],
+      "date": "2025-04-02T12:00:00Z"
+    },
+    {
+      "id": "54gf",
+      "id_user": "a903",
+      "role_user": "teacher",
+      "is_anonim": true,
+      "type": "common_forum",
+      "name": "Как лучше обьяснять тригонометрию ученикам?2",
+      "description": "Как лучше всего преподнести тему тригонометрию ученикам?",
+      "like": [
+        "1d656_student",
+        "a903_teacher"
+      ],
+      "dislike": [
+        "1_teacher",
+        "1_student"
+      ],
+      "date": "2025-04-11T12:00:00Z"
+    },
+    {
+      "id": "54gf1",
+      "id_user": "a903",
+      "role_user": "teacher",
+      "is_anonim": false,
+      "type": "common_forum",
+      "name": "Как лучше обьяснять тригонометрию ученикам?3",
+      "description": "Как лучше всего преподнести тему тригонометрию ученикам?",
+      "like": [
+        "1d656_student",
+        "1_student"
+      ],
+      "dislike": [
+        "1_teacher"
+      ],
+      "date": "2025-04-13T15:00:00Z"
+    },
+    {
+      "id": "bba5",
+      "id_user": "a903",
+      "role_user": "teacher",
+      "is_anonim": false,
+      "type": "common_forum",
+      "name": "ffgdgfgfgfdf",
+      "description": "fgfd  fg fdg gfdg fgfgdfgasg ch nn ",
+      "like": [],
+      "dislike": [],
+      "date": "2025-04-09T12:00:00Z"
+    },
+    {
+      "id": "25c5",
+      "id_user": "a903",
+      "role_user": "teacher",
+      "is_anonim": true,
+      "type": "common_forum",
+      "name": "fdgfgdfgfdgfg fgfg fcvx",
+      "description": "aerwe r ew wt 2 t rey 5687 ut ew",
+      "like": [],
+      "dislike": [],
+      "date": "2025-04-03T12:00:00Z"
+    }
+  ],
+  "ForumAnswers": [
+    {
+      "id": "44ff",
+      "id_message": "54gf",
+      "id_user": "1d654",
+      "role_user": "student",
+      "is_anonim": true,
+      "text": "Никак",
+      "like": [
+        "1d656_student",
+        "1_student",
+        "a903_teacher"
+      ],
+      "dislike": [
+        "1_teacher"
+      ],
+      "date": "2025-05-1T12:00:00Z"
+    },
+    {
+      "id": "44fe",
+      "id_message": "54gf",
+      "id_user": "1d659",
+      "role_user": "student",
+      "is_anonim": false,
+      "text": "Проще сдаться",
+      "like": [
+        "1d656_student",
+        "a903_teacher"
+      ],
+      "dislike": [
+        "1_teacher",
+        "1_student"
+      ],
+      "date": "2025-05-10T12:00:00Z"
+    },
+    {
+      "id": "44fe",
+      "id_message": "54gf1",
+      "id_user": "1d657",
+      "role_user": "student",
+      "is_anonim": false,
+      "text": "Невозможно.",
+      "like": [
+        "1d656_student"
+      ],
+      "dislike": [
+        "1_teacher",
+        "1_student"
+      ],
+      "date": "2025-04-10T12:00:00Z"
+    },
+    {
+      "id": "44f1",
+      "id_message": "54gf",
+      "id_user": "a903",
+      "role_user": "teacher",
+      "is_anonim": false,
+      "text": "Невозможно.",
+      "like": [
+        "1d656_student"
+      ],
+      "dislike": [
+        "1_teacher",
+        "1_student",
+        "a903_teacher"
+      ],
+      "date": "2025-04-11T12:00:00Z"
+    },
+    {
+      "id": "8ded",
+      "id_message": "54gf",
+      "id_user": "1",
+      "role_user": "student",
+      "is_anonim": false,
+      "text": "fbvvbvbcbbc",
+      "like": [
+        "a903_teacher"
+      ],
+      "dislike": [],
+      "date": "2025-04-20T12:00:00Z"
+    },
+    {
+      "id": "37c4",
+      "id_message": "54gf",
+      "id_user": "1",
+      "role_user": "student",
+      "is_anonim": false,
+      "text": "tryjghjhyerehj",
+      "like": [
+        "a903_teacher"
+      ],
+      "dislike": [],
+      "date": "2025-05-10T12:11:00Z"
+    },
+    {
+      "id": "edd0",
+      "id_message": "54gf",
+      "id_user": "1",
+      "role_user": "student",
+      "is_anonim": false,
+      "text": "fdgfgdfgdgfd",
+      "like": [],
+      "dislike": [],
+      "date": "2025-05-10T25:00:00Z"
+    },
+    {
+      "id": "d783",
+      "id_message": "bba5",
+      "id_user": "1",
+      "type_user": "student",
+      "is_anonim": false,
+      "text": "gfd fgfgh tryt ghg",
+      "like": [],
+      "dislike": [],
+      "date": "2025-04-01T12:00:00Z"
+    }
+  ],
+  "Avatars": [
+    {
+      "id": "0",
+      "name": "base.jpg"
+    },
+    {
+      "id": "1",
+      "name": "achievement_1.jpg"
+    },
+    {
+      "id": "2",
+      "name": "achievement_2.jpg"
+    },
+    {
+      "id": "3",
+      "name": "achievement_3.jpg"
+    },
+    {
+      "id": "4",
+      "name": "achievement_4.jpg"
+    },
+    {
+      "id": "5",
+      "name": "achievement_5.jpg"
+    },
+    {
+      "id": "6",
+      "name": "achievement_6.jpg"
+    },
+    {
+      "id": "7",
+      "name": "achievement_7.jpg"
+    },
+    {
+      "id": "8",
+      "name": "achievement_8.jpg"
+    },
+    {
+      "id": "9",
+      "name": "achievement_9.jpg"
+    },
+    {
+      "id": "10",
+      "name": "achievement_10.jpg"
+    },
+    {
+      "id": "11",
+      "name": "achievement_11.jpg"
+    },
+    {
+      "id": "12",
+      "name": "achievement_12.jpg"
+    }
+  ],
+  "Achievements": [
+    {
+      "id": "1",
+      "name": "Алгебраические выражения и преобразования на 10",
+      "condition": "Что бы получить достижение пройдите главу 'Алгебраические выражения и преобразования' на 10",
+      "type": "complete_chapter_1",
+      "avard": "1"
+    },
+    {
+      "id": "2",
+      "name": "Логарифмы, тригонометрия, обратные функции на 10",
+      "condition": "Что бы получить достижение пройдите главу 'Логарифмы, тригонометрия, обратные функции' на 10",
+      "type": "complete_chapter_2",
+      "avard": "2"
+    },
+    {
+      "id": "3",
+      "name": "Уравнения на 10",
+      "condition": "Что бы получить достижение пройдите главу 'Уравнения' на 10",
+      "type": "complete_chapter_3",
+      "avard": "3"
+    },
+    {
+      "id": "4",
+      "name": "Неравенства на 10",
+      "condition": "Что бы получить достижение пройдите главу 'Неравенства' на 10",
+      "type": "complete_chapter_4",
+      "avard": "4"
+    },
+    {
+      "id": "5",
+      "name": "Системы уравнений на 10",
+      "condition": "Что бы получить достижение пройдите главу 'Системы уравнений' на 10",
+      "type": "complete_chapter_5",
+      "avard": "5"
+    },
+    {
+      "id": "6",
+      "name": "Текстовые задачи на 10",
+      "condition": "Что бы получить достижение пройдите главу 'Текстовые задачи' на 10",
+      "type": "complete_chapter_6",
+      "avard": "6"
+    },
+    {
+      "id": "7",
+      "name": "Методы решения (замена, подстановка и др.) на 10",
+      "condition": "Что бы получить достижение пройдите главу 'Методы решения (замена, подстановка и др.)' на 10",
+      "type": "complete_chapter_7",
+      "avard": "7"
+    },
+    {
+      "id": "8",
+      "name": "Функции, графики, производная, экстремумы на 10",
+      "condition": "Что бы получить достижение пройдите главу 'Функции, графики, производная, экстремумы' на 10",
+      "type": "complete_chapter_8",
+      "avard": "8"
+    },
+    {
+      "id": "9",
+      "name": "Прогрессии на 10",
+      "condition": "Что бы получить достижение пройдите главу 'Прогрессии' на 10",
+      "type": "complete_chapter_9",
+      "avard": "9"
+    },
+    {
+      "id": "10",
+      "name": "Теория чисел и делимость на 10",
+      "condition": "Что бы получить достижение пройдите главу 'Теория чисел и делимость' на 10",
+      "type": "complete_chapter_10",
+      "avard": "10"
+    },
+    {
+      "id": "11",
+      "name": "Планиметрия на 10",
+      "condition": "Что бы получить достижение пройдите главу 'Планиметрия' на 10",
+      "type": "complete_chapter_11",
+      "avard": "11"
+    },
+    {
+      "id": "12",
+      "name": "Стереометрия на 10",
+      "condition": "Что бы получить достижение пройдите главу 'Стереометрия' на 10",
+      "type": "complete_chapter_12",
+      "avard": "12"
+    }
+  ],
+  "Tasks": [
+    {
+      "id": "31",
+      "name": "A1",
+      "text": "На рисунке изображены две окружности с центрами в точках B и D. Найдите длину отрезка CD, если AC = 6/3, BE = $14\\sqrt{3}$.",
+      "options": [
+        {
+          "id": 1,
+          "latex": "$\\frac{8}{3}$"
+        },
+        {
+          "id": 2,
+          "latex": "$\\frac{10}{3}$"
+        },
+        {
+          "id": 3,
+          "latex": "$\\frac{4}{3}$"
+        },
+        {
+          "id": 4,
+          "latex": "$7\\sqrt{3}$"
+        },
+        {
+          "id": 5,
+          "latex": "$3\\sqrt{3}$"
+        }
+      ],
+      "answer": "3",
+      "topic": [
+        "11"
+      ],
+      "difficulty": "1",
+      "id_year": "3221",
+      "var": 1
+    },
+    {
+      "id": "32",
+      "name": "A2",
+      "text": "Наибольшее целое число, принадлежащее отрезку $\\log_3 27$ и $\\frac{\\sqrt{121}}{2}$, равно:",
+      "options": [
+        {
+          "id": 1,
+          "latex": "3"
+        },
+        {
+          "id": 2,
+          "latex": "2"
+        },
+        {
+          "id": 3,
+          "latex": "4"
+        },
+        {
+          "id": 4,
+          "latex": "5"
+        },
+        {
+          "id": 5,
+          "latex": "1"
+        }
+      ],
+      "answer": "1",
+      "topic": [
+        "1",
+        "2",
+        "10"
+      ],
+      "difficulty": "1",
+      "id_year": "3221",
+      "var": 1
+    },
+    {
+      "id": "33",
+      "name": "A3",
+      "text": "Среди значений переменной x, равных $7$, $\\frac{3\\pi}{6}$, $\\frac{4\\pi}{3}$, $\\frac{5\\pi}{6}$, $3\\pi$, укажите то, при котором значение функции $y = \\tg x$ положительное.",
+      "options": [
+        {
+          "id": 1,
+          "latex": "$\\frac{2\\pi}{3}$"
+        },
+        {
+          "id": 2,
+          "latex": "$\\frac{5\\pi}{6}$"
+        },
+        {
+          "id": 3,
+          "latex": "$\\frac{3\\pi}{4}$"
+        },
+        {
+          "id": 4,
+          "latex": "$\\frac{4\\pi}{3}$"
+        },
+        {
+          "id": 5,
+          "latex": "$3\\pi$"
+        }
+      ],
+      "answer": "4",
+      "topic": [
+        "2",
+        "8"
+      ],
+      "difficulty": "1",
+      "id_year": "3221",
+      "var": 1
+    },
+    {
+      "id": "34",
+      "name": "A4",
+      "text": "Найдите сумму всех целых чисел, кратных 4, на промежутке (120; 135].",
+      "options": [
+        {
+          "id": 1,
+          "latex": "256"
+        },
+        {
+          "id": 2,
+          "latex": "384"
+        },
+        {
+          "id": 3,
+          "latex": "404"
+        },
+        {
+          "id": 4,
+          "latex": "260"
+        },
+        {
+          "id": 5,
+          "latex": "896"
+        }
+      ],
+      "answer": "2",
+      "topic": [
+        "10"
+      ],
+      "difficulty": "1",
+      "id_year": "3221",
+      "var": 1
+    },
+    {
+      "id": "35",
+      "name": "A5",
+      "text": "Укажите номер уравнения, которое имеет корень, равный 3.",
+      "options": [
+        {
+          "id": 1,
+          "latex": "$x^2 = 3$"
+        },
+        {
+          "id": 2,
+          "latex": "$9^x = 81$"
+        },
+        {
+          "id": 3,
+          "latex": "$|x| + 3 = 0$"
+        },
+        {
+          "id": 4,
+          "latex": "$\\log_3(x - 3) = 0$"
+        },
+        {
+          "id": 5,
+          "latex": "$3x - 9 = 24 - 9$"
+        }
+      ],
+      "answer": "5",
+      "topic": [
+        "3"
+      ],
+      "difficulty": "1",
+      "id_year": "3221",
+      "var": 1
+    },
+    {
+      "id": "36",
+      "name": "A6",
+      "text": "Пусть a = 11,2. Значение выражения $a^2$, представленное в стандартном виде, равно:",
+      "options": [
+        {
+          "id": 1,
+          "latex": "$1{,}2544\\cdot 10^2$"
+        },
+        {
+          "id": 2,
+          "latex": "$1{,}2544\\cdot 10^{-2}$"
+        },
+        {
+          "id": 3,
+          "latex": "$1{,}2544\\cdot 10^4$"
+        },
+        {
+          "id": 4,
+          "latex": "$1{,}2544\\cdot 10^4$"
+        },
+        {
+          "id": 5,
+          "latex": "$12{,}544\\cdot 10^{-1}$"
+        }
+      ],
+      "answer": "1",
+      "topic": [
+        "1"
+      ],
+      "difficulty": "1",
+      "id_year": "3221",
+      "var": 1
+    },
+    {
+      "id": "37",
+      "name": "A7",
+      "text": "Дан треугольник ABC, в котором AM = 3,6. Используя данные рисунка, найдите длину стороны AC треугольника ABC.",
+      "options": [
+        {
+          "id": 1,
+          "latex": "9"
+        },
+        {
+          "id": 2,
+          "latex": "8,2"
+        },
+        {
+          "id": 3,
+          "latex": "10,6"
+        },
+        {
+          "id": 4,
+          "latex": "10"
+        },
+        {
+          "id": 5,
+          "latex": "11"
+        }
+      ],
+      "answer": "4",
+      "topic": [
+        "11"
+      ],
+      "difficulty": "1",
+      "id_year": "3221",
+      "var": 1
+    },
+    {
+      "id": "38",
+      "name": "A8",
+      "text": "Расстояние от пункта A до пункта B по реке плот проплыл за 12 часов, а катер — за 2 часа. Укажите номер формулы, которой связаны собственная скорость катера $v_k$ и скорость течения реки $v_p$.",
+      "options": [
+        {
+          "id": 1,
+          "latex": "$v_k = 4{,}5 v_p$"
+        },
+        {
+          "id": 2,
+          "latex": "$v_k = 50 v_p$"
+        },
+        {
+          "id": 3,
+          "latex": "$v_k = 40 v_p$"
+        },
+        {
+          "id": 4,
+          "latex": "$v_k = 60 v_p$"
+        },
+        {
+          "id": 5,
+          "latex": "$v_k = 5{,}5 v_p$"
+        }
+      ],
+      "answer": "1",
+      "topic": [
+        "6"
+      ],
+      "difficulty": "1",
+      "id_year": "3221",
+      "var": 1
+    },
+    {
+      "id": "39",
+      "name": "A9",
+      "text": "Анна уменьшила ширину фотографии 15×21 см на 5 см так, что отношение ширины к высоте не изменилось. Найдите высоту новой фотографии.",
+      "options": [
+        {
+          "id": 1,
+          "latex": "15"
+        },
+        {
+          "id": 2,
+          "latex": "13"
+        },
+        {
+          "id": 3,
+          "latex": "14"
+        },
+        {
+          "id": 4,
+          "latex": "16"
+        },
+        {
+          "id": 5,
+          "latex": "12"
+        }
+      ],
+      "answer": "3",
+      "topic": [
+        "11",
+        "7"
+      ],
+      "difficulty": "1",
+      "id_year": "3221",
+      "var": 1
+    },
+    {
+      "id": "40",
+      "name": "A10",
+      "text": "Дана функция y = |x|. График функции y = g(x) получен сдвигом графика y = |x| на 12 единиц влево. Найдите значение g(-5) + g(1).",
+      "options": [
+        {
+          "id": 1,
+          "latex": "28"
+        },
+        {
+          "id": 2,
+          "latex": "-18"
+        },
+        {
+          "id": 3,
+          "latex": "30"
+        },
+        {
+          "id": 4,
+          "latex": "72"
+        },
+        {
+          "id": 5,
+          "latex": "20"
+        }
+      ],
+      "answer": "5",
+      "topic": [
+        "8"
+      ],
+      "difficulty": "2",
+      "id_year": "3221",
+      "var": 1
+    },
+    {
+      "id": "41",
+      "name": "A11",
+      "text": "Найдите количество всех целых решений двойного неравенства $0 < x^2 - 5x < 36$.",
+      "options": [
+        {
+          "id": 1,
+          "latex": "9"
+        },
+        {
+          "id": 2,
+          "latex": "8"
+        },
+        {
+          "id": 3,
+          "latex": "10"
+        },
+        {
+          "id": 4,
+          "latex": "2"
+        },
+        {
+          "id": 5,
+          "latex": "4"
+        }
+      ],
+      "answer": "2",
+      "topic": [
+        "4",
+        "5"
+      ],
+      "difficulty": "2",
+      "id_year": "3221",
+      "var": 1
+    },
+    {
+      "id": "42",
+      "name": "A12",
+      "text": "Среди чисел $-\\sqrt{21}; -\\sqrt{37}; -\\sqrt{13}; -\\sqrt{53}; -\\sqrt{74}$ выберите те, которые НЕ принадлежат множеству значений функции $y = -(x - 2)^2 - 6$.",
+      "options": [
+        {
+          "id": 1,
+          "latex": "$-\\sqrt{21}$"
+        },
+        {
+          "id": 2,
+          "latex": "$-\\sqrt{37}$"
+        },
+        {
+          "id": 3,
+          "latex": "$-\\sqrt{13}$"
+        },
+        {
+          "id": 4,
+          "latex": "$-\\sqrt{53}$"
+        },
+        {
+          "id": 5,
+          "latex": "$-\\sqrt{74}$"
+        }
+      ],
+      "answer": "[1,3]",
+      "topic": [
+        "8"
+      ],
+      "difficulty": "2",
+      "id_year": "3221",
+      "var": 1
+    },
+    {
+      "id": "43",
+      "name": "A13",
+      "text": "Представьте многочлен $5ab^2c + (-2abcb) + 3b^2ca$ в стандартном виде.",
+      "options": [
+        {
+          "id": 1,
+          "latex": "$-30ab^2c$"
+        },
+        {
+          "id": 2,
+          "latex": "$6a^3b^6c^3$"
+        },
+        {
+          "id": 3,
+          "latex": "$6ab^2c$"
+        },
+        {
+          "id": 4,
+          "latex": "$-30a^2b^6c^3$"
+        },
+        {
+          "id": 5,
+          "latex": "$6ac$"
+        }
+      ],
+      "answer": "3",
+      "topic": [
+        "1",
+        "10"
+      ],
+      "difficulty": "2",
+      "id_year": "3221",
+      "var": 1
+    },
+    {
+      "id": "44",
+      "name": "A14",
+      "text": "Укажите номер верного утверждения.",
+      "options": [
+        {
+          "id": 1,
+          "latex": "$-\\frac{13}{17} < -\\frac{13}{18}$"
+        },
+        {
+          "id": 2,
+          "latex": "$\\log_{125} 5 = -3$"
+        },
+        {
+          "id": 3,
+          "latex": "$-\\frac{15}{23} < -\\frac{16}{23}$"
+        },
+        {
+          "id": 4,
+          "latex": "0,425 < 0,4051"
+        },
+        {
+          "id": 5,
+          "latex": "$3^{-2} = -9$"
+        }
+      ],
+      "answer": "1",
+      "topic": [
+        "1",
+        "2"
+      ],
+      "difficulty": "2",
+      "id_year": "3221",
+      "var": 1
+    },
+    {
+      "id": "45",
+      "name": "A15",
+      "text": "Плоскость, удалённая от центра сферы на 12/3, пересекает её по окружности длиной $10\\sqrt{3}\\pi$. Найдите площадь сферы.",
+      "options": [
+        {
+          "id": 1,
+          "latex": "$1014\\pi$"
+        },
+        {
+          "id": 2,
+          "latex": "$432\\pi$"
+        },
+        {
+          "id": 3,
+          "latex": "$676\\pi$"
+        },
+        {
+          "id": 4,
+          "latex": "$3042\\pi$"
+        },
+        {
+          "id": 5,
+          "latex": "$2028\\pi$"
+        }
+      ],
+      "answer": "5",
+      "topic": [
+        "12"
+      ],
+      "difficulty": "2",
+      "id_year": "3221",
+      "var": 1
+    },
+    {
+      "id": "46",
+      "name": "A16",
+      "text": "Укажите номера функций, точка минимума которых равна 2.",
+      "options": [
+        {
+          "id": 1,
+          "latex": "$f(x) = \\frac{x^2} {x-1}$"
+        },
+        {
+          "id": 2,
+          "latex": "$f(x) = -x^2 + 4x$"
+        },
+        {
+          "id": 3,
+          "latex": "$f(x) = x^3 /3 - 1{,}5x^2 + 2x + 16$"
+        },
+        {
+          "id": 4,
+          "latex": "$f(x) = \\frac{3} 4 x^4 - 6x^2$"
+        },
+        {
+          "id": 5,
+          "latex": "$f(x) = (2x + 5)(2 - 3x^2)$"
+        }
+      ],
+      "answer": "[1,3,4]",
+      "topic": [
+        "8"
+      ],
+      "difficulty": "2",
+      "id_year": "3221",
+      "var": 1
+    },
+    {
+      "id": "47",
+      "name": "A17",
+      "text": "Найдите сумму корней уравнения $(x + 2)(3x^2 - 27x + 8) / (x^2 - 4) = 0$.",
+      "options": [
+        {
+          "id": 1,
+          "latex": "-9"
+        },
+        {
+          "id": 2,
+          "latex": "27"
+        },
+        {
+          "id": 3,
+          "latex": "$2 \\frac{2}{3}$"
+        },
+        {
+          "id": 4,
+          "latex": "9"
+        },
+        {
+          "id": 5,
+          "latex": "-$2 \\frac{2}{3}$"
+        }
+      ],
+      "answer": "2",
+      "topic": [
+        "3",
+        "7"
+      ],
+      "difficulty": "2",
+      "id_year": "3221",
+      "var": 1
+    },
+    {
+      "id": "48",
+      "name": "A18",
+      "text": "Ребро основания правильной четырёхугольной пирамиды равно 6, а площадь диагонального сечения равна $12\\sqrt{2}$. Найдите площадь полной поверхности пирамиды.",
+      "options": [
+        {
+          "id": 1,
+          "latex": "48"
+        },
+        {
+          "id": 2,
+          "latex": "96"
+        },
+        {
+          "id": 3,
+          "latex": "72"
+        },
+        {
+          "id": 4,
+          "latex": "108"
+        },
+        {
+          "id": 5,
+          "latex": "54"
+        }
+      ],
+      "answer": "4",
+      "topic": [
+        "12"
+      ],
+      "difficulty": "2",
+      "id_year": "3221",
+      "var": 1
+    },
+    {
+      "id": "49",
+      "name": "B1",
+      "text": "Выберите три верных утверждения.\n1) точка, симметричная точке A(-3; 5) относительно точки B(0; 1), имеет координаты (5; -5)\n2) точка, симметричная точке A(-3; 5) относительно оси Oy, имеет координаты (3; 5)\n3) точка, симметричная точке A(-3; 5) относительно начала координат, имеет координаты (3; -5)\n4) точка, симметричная точке A(-3; 5) относительно прямой y = 2, имеет координаты (-3; -1)\n5) точка, симметричная точке A(-3; 5) относительно прямой x = 1, имеет координаты (-3; -3)\n6) точка, симметричная точке A(-3; 5) относительно оси Ox, имеет координаты (-3; -5)",
+      "options": [
+        {
+          "id": 1,
+          "latex": "1"
+        },
+        {
+          "id": 2,
+          "latex": "2"
+        },
+        {
+          "id": 3,
+          "latex": "3"
+        },
+        {
+          "id": 4,
+          "latex": "4"
+        },
+        {
+          "id": 5,
+          "latex": "5"
+        },
+        {
+          "id": 6,
+          "latex": "6"
+        }
+      ],
+      "answer": "[2,3,6]",
+      "topic": [
+        "11",
+        "8"
+      ],
+      "difficulty": "3",
+      "id_year": "3221",
+      "var": 1
+    },
+    {
+      "id": "50",
+      "name": "B2",
+      "text": "Длины средних линий треугольника равны 4, 5 и 6.\nДля каждого из предложений А–В подберите окончание 1–6.\n\nНачало:\nA) Длина наибольшей стороны треугольника равна ...\nБ) Косинус наибольшего угла треугольника равен ...\nВ) Радиус описанной окружности равен ...",
+      "options": [
+        {
+          "id": 1,
+          "latex": "1"
+        },
+        {
+          "id": 2,
+          "latex": "12"
+        },
+        {
+          "id": 3,
+          "latex": "$\\frac{32}{7}$"
+        },
+        {
+          "id": 4,
+          "latex": "15"
+        },
+        {
+          "id": 5,
+          "latex": "$\\frac{16\\sqrt{7}}{7}$"
+        },
+        {
+          "id": 6,
+          "latex": "8"
+        }
+      ],
+      "answer": "A2B6B5",
+      "topic": [
+        "11"
+      ],
+      "difficulty": "3",
+      "id_year": "3221",
+      "var": 1
+    },
+    {
+      "id": "51",
+      "name": "B3",
+      "text": "Для неравенства (x - 5)(x + 15) > 0 выберите три верных утверждения.\n1) число 0 является решением неравенства\n2) число 5 является наибольшим целым положительным решением\n3) число -16 является наибольшим целым отрицательным решением\n4) количество всех целых решений равно 19\n5) неравенство верно при x ∈ [8; 10]\n6) количество целых решений на промежутке [-17; -14] равно 2",
+      "options": [],
+      "answer": "[3,4,6]",
+      "topic": [
+        "4"
+      ],
+      "difficulty": "3",
+      "id_year": "3221",
+      "var": 1
+    },
+    {
+      "id": "52",
+      "name": "B4",
+      "text": "Сплав содержит 72% олова и ещё четыре металла, массы которых равны между собой. Один из этих металлов — цинк массой 63 г. Найдите массу сплава.",
+      "options": [],
+      "answer": "900",
+      "topic": [
+        "6",
+        "1"
+      ],
+      "difficulty": "3",
+      "id_year": "3221",
+      "var": 1
+    },
+    {
+      "id": "53",
+      "name": "B5",
+      "text": "Найдите (в градусах) наименьший корень уравнения $\\sqrt{3}\\sin x + \\cos x = 0$ на промежутке [-270°; -20°].",
+      "options": [],
+      "answer": "-210",
+      "topic": [
+        "2",
+        "7"
+      ],
+      "difficulty": "3",
+      "id_year": "3221",
+      "var": 1
+    },
+    {
+      "id": "54",
+      "name": "B6",
+      "text": "Образующая конуса длиной 6 наклонена к основанию под углом $\\varphi = \\arccos\\frac{\\sqrt 17}{3}$. Найдите объём цилиндра с теми же основанием и высотой. В ответ запишите значение выражения $\\frac{V}{2\\pi}$.",
+      "options": [],
+      "answer": "56",
+      "topic": [
+        "12"
+      ],
+      "difficulty": "3",
+      "id_year": "3221",
+      "var": 1
+    },
+    {
+      "id": "55",
+      "name": "B7",
+      "text": "Найдите значение выражения $51^{1/3}\\cdot \\ctg(\\arccos(-\\cos(-37°)))$.",
+      "options": [],
+      "answer": "153",
+      "topic": [
+        "2"
+      ],
+      "difficulty": "3",
+      "id_year": "3221",
+      "var": 1
+    },
+    {
+      "id": "56",
+      "name": "B8",
+      "text": "Найдите произведение наименьшего целого решения на количество всех целых решений неравенства $3^{x^2} + 243 > 2^{1-x^2} 6^{x^2}$.",
+      "options": [],
+      "answer": "-10",
+      "topic": [
+        "3"
+      ],
+      "difficulty": "4",
+      "id_year": "3221",
+      "var": 1
+    },
+    {
+      "id": "57",
+      "name": "B9",
+      "text": "Найдите сумму корней уравнения $\\sqrt[6]{x^2 - 2x - 8} - \\sqrt[6]{6x + 1}=0$.",
+      "options": [],
+      "answer": "1",
+      "topic": [
+        "3",
+        "1",
+        "7"
+      ],
+      "difficulty": "4",
+      "id_year": "3221",
+      "var": 1
+    },
+    {
+      "id": "58",
+      "name": "B10",
+      "text": "В параллелограмме ABCD сторона AB равна диагонали BD. Описанная около треугольника ABD окружность делит диагональ AC на отрезки AM = 84 и MC = 16. Найдите площадь параллелограмма.",
+      "options": [],
+      "answer": "3200",
+      "topic": [
+        "11",
+        "8"
+      ],
+      "difficulty": "4",
+      "id_year": "3221",
+      "var": 1
+    },
+    {
+      "id": "59",
+      "name": "B11",
+      "text": "Найдите произведение наименьшего целого решения на количество всех целых решений неравенства $\\log_{\\sqrt 10 -3}\\frac {x^2 + 4x +4}{x + 14} \\ge 0$.",
+      "options": [],
+      "answer": "-35",
+      "topic": [
+        "4"
+      ],
+      "difficulty": "4",
+      "id_year": "3221",
+      "var": 1
+    },
+    {
+      "id": "60",
+      "name": "B12",
+      "text": "Основанием прямой призмы $ABCA_1B_1C_1$ является прямоугольный треугольник ABC с $AC = 6\\sqrt{3}$ и углом ACB = 30°. Высота призмы равна $3\\sqrt{3}$. Найдите значение выражения $\\frac{24}{\\tg^2 \\alpha}$, где α — угол между диагональю $BC_1$ боковой грани $BB_1C_1C$ и плоскостью $AA_1C$.",
+      "options": [],
+      "answer": "104",
+      "topic": [
+        "12"
+      ],
+      "difficulty": "4",
+      "id_year": "3221",
+      "var": 1
+    },
+    {
+      "id": "61",
+      "name": "B13",
+      "text": "Два тела одновременно начали прямолинейное движение навстречу друг другу. Одно из них проходит в первую минуту 4 м, а в каждую последующую проходит на 2 м больше, чем в предыдущую. Другое тело проходит в первую минуту 37 м, а в каждую последующую проходит на 3 м меньше, чем в предыдущую. Через сколько минут эти тела встретятся, если первоначальное расстояние между ними было равно 426 м?",
+      "options": [],
+      "answer": "12",
+      "topic": [
+        "6",
+        "9",
+        "7"
+      ],
+      "difficulty": "4",
+      "id_year": "3221",
+      "var": 1
+    },
+    {
+      "id": "62",
+      "name": "B14",
+      "text": "Основание пирамиды SABCD — равнобедренная трапеция ABCD (AD ∥ BC), AB = $6\\sqrt{2}$, ∠BAD = 45°. Вершина S удалена на расстояние 9 от каждой из прямых AB ,BC CD и AD. Через середину высоты пирамиды проведена секущая плоскость, параллельная основанию, которая делит пирамиду на две части. Найдите объём большей части пирамиды.",
+      "options": [],
+      "answer": "126",
+      "topic": [
+        "12",
+        "11"
+      ],
+      "difficulty": "4",
+      "id_year": "3221",
+      "var": 1
+    },
+    {
+      "id": "63",
+      "name": "A1",
+      "text": "В таблице приведены данные о численности населения в пяти областных центрах Беларуси.\n\nГород — Численность населения (чел.)\nБрест — $3{,}4\\cdot10^5$\nВитебск — $3{,}69\\cdot10^5$\nГомель — $5{,}21\\cdot10^5$\nГродно — $3{,}66\\cdot10^5$\nМогилёв — $3{,}78\\cdot10^5$\n\nУкажите город с наибольшей численностью населения.",
+      "options": [
+        {
+          "id": 1,
+          "latex": "Брест"
+        },
+        {
+          "id": 2,
+          "latex": "Витебск"
+        },
+        {
+          "id": 3,
+          "latex": "Гомель"
+        },
+        {
+          "id": 4,
+          "latex": "Гродно"
+        },
+        {
+          "id": 5,
+          "latex": "Могилёв"
+        }
+      ],
+      "answer": "3",
+      "topic": [
+        "1"
+      ],
+      "difficulty": "1",
+      "id_year": "3224",
+      "var": 1
+    },
+    {
+      "id": "64",
+      "name": "A2",
+      "text": "На рисунке изображена правильная пятиугольная призма $ABCDEA_1B_1C_1D_1E_1$. Найдите площадь боковой поверхности призмы, если площадь прямоугольника $AA_1E_1E$ равна $2{,}6$.",
+      "options": [
+        {
+          "id": 1,
+          "latex": "18,2"
+        },
+        {
+          "id": 2,
+          "latex": "7,6"
+        },
+        {
+          "id": 3,
+          "latex": "26"
+        },
+        {
+          "id": 4,
+          "latex": "6,5"
+        },
+        {
+          "id": 5,
+          "latex": "13"
+        }
+      ],
+      "answer": "5",
+      "topic": [
+        "11"
+      ],
+      "difficulty": "1",
+      "id_year": "3224",
+      "var": 1
+    },
+    {
+      "id": "65",
+      "name": "A3",
+      "text": "Выразите $a$ из пропорции $\\frac{4}{9b} = \\frac{a}{c}$.",
+      "options": [
+        {
+          "id": 1,
+          "latex": "$a = \\frac{36b}{c}$"
+        },
+        {
+          "id": 2,
+          "latex": "$a = 2^0 c$"
+        },
+        {
+          "id": 3,
+          "latex": "$a = \\frac{4c}{9b}$"
+        },
+        {
+          "id": 4,
+          "latex": "$a = \\frac{36b}{4c}$"
+        },
+        {
+          "id": 5,
+          "latex": "$a = \\frac{c}{4}$"
+        }
+      ],
+      "answer": "3",
+      "topic": [
+        "1"
+      ],
+      "difficulty": "1",
+      "id_year": "3224",
+      "var": 1
+    },
+    {
+      "id": "66",
+      "name": "A4",
+      "text": "Среди чисел $4$, $6$, $10$, $-1$, $-5$ укажите то, которое является решением неравенства $\\frac{-2}{5}x > 1$.",
+      "options": [
+        {
+          "id": 1,
+          "latex": "4"
+        },
+        {
+          "id": 2,
+          "latex": "6"
+        },
+        {
+          "id": 3,
+          "latex": "10"
+        },
+        {
+          "id": 4,
+          "latex": "-1"
+        },
+        {
+          "id": 5,
+          "latex": "-5"
+        }
+      ],
+      "answer": "1",
+      "topic": [
+        "4",
+        "7"
+      ],
+      "difficulty": "1",
+      "id_year": "3224",
+      "var": 1
+    },
+    {
+      "id": "67",
+      "name": "A5",
+      "text": "На рисунке изображён график функции $y=f(x)$, определённой на промежутке $[-3;5]$. Укажите точку максимума функции.",
+      "options": [
+        {
+          "id": 1,
+          "latex": "3"
+        },
+        {
+          "id": 2,
+          "latex": "2"
+        },
+        {
+          "id": 3,
+          "latex": "5"
+        },
+        {
+          "id": 4,
+          "latex": "-1"
+        },
+        {
+          "id": 5,
+          "latex": "-3"
+        }
+      ],
+      "answer": "2",
+      "topic": [
+        "8"
+      ],
+      "difficulty": "1",
+      "id_year": "3224",
+      "var": 1
+    },
+    {
+      "id": "68",
+      "name": "A6",
+      "text": "Среди данных утверждений укажите номера НЕверных.",
+      "options": [
+        {
+          "id": 1,
+          "latex": "Число 2 является простым"
+        },
+        {
+          "id": 2,
+          "latex": "Числа 8 и $-8$ являются противоположными"
+        },
+        {
+          "id": 3,
+          "latex": "Число $4125$ делится на 3"
+        },
+        {
+          "id": 4,
+          "latex": "Число $\\sqrt{3}$ — иррациональное"
+        },
+        {
+          "id": 5,
+          "latex": "Число 4 кратно числу 24"
+        }
+      ],
+      "answer": "[2,5]",
+      "topic": [
+        "10"
+      ],
+      "difficulty": "2",
+      "id_year": "3224",
+      "var": 1
+    },
+    {
+      "id": "69",
+      "name": "A7",
+      "text": "С дачного участка собрали 45 кг овощей — моркови и свёклы. Найдите, сколько килограммов свёклы собрали, если морковь составляет $\\frac{3}{5}$ всех овощей.",
+      "options": [
+        {
+          "id": 1,
+          "latex": "18"
+        },
+        {
+          "id": 2,
+          "latex": "27"
+        },
+        {
+          "id": 3,
+          "latex": "20"
+        },
+        {
+          "id": 4,
+          "latex": "15"
+        },
+        {
+          "id": 5,
+          "latex": "21"
+        }
+      ],
+      "answer": "1",
+      "topic": [
+        "6",
+        "1"
+      ],
+      "difficulty": "2",
+      "id_year": "3224",
+      "var": 1
+    },
+    {
+      "id": "70",
+      "name": "A8",
+      "text": "Значение выражения $\\arcsin 1 + \\arccos 1$ равно:",
+      "options": [
+        {
+          "id": 1,
+          "latex": "$\\frac{\\pi}{2}$"
+        },
+        {
+          "id": 2,
+          "latex": "$\\pi$"
+        },
+        {
+          "id": 3,
+          "latex": "$\\frac{3\\pi}{2}$"
+        },
+        {
+          "id": 4,
+          "latex": "0"
+        },
+        {
+          "id": 5,
+          "latex": "2"
+        }
+      ],
+      "answer": "3",
+      "topic": [
+        "2"
+      ],
+      "difficulty": "2",
+      "id_year": "3224",
+      "var": 1
+    },
+    {
+      "id": "71",
+      "name": "A9",
+      "text": "Найдите объём конуса, если его осевым сечением является равносторонний треугольник с высотой $\\frac{3}{\\sqrt{3}}$.",
+      "options": [
+        {
+          "id": 1,
+          "latex": "$\\frac{27}{3\\sqrt{7}}$"
+        },
+        {
+          "id": 2,
+          "latex": "$\\frac{6}{3\\sqrt{7}}$"
+        },
+        {
+          "id": 3,
+          "latex": "$18\\sqrt{7}$"
+        },
+        {
+          "id": 4,
+          "latex": "$\\frac{9}{3\\sqrt{7}}$"
+        },
+        {
+          "id": 5,
+          "latex": "$\\frac{18}{3\\sqrt{7}}$"
+        }
+      ],
+      "answer": "4",
+      "topic": [
+        "12"
+      ],
+      "difficulty": "2",
+      "id_year": "3224",
+      "var": 1
+    },
+    {
+      "id": "72",
+      "name": "A10",
+      "text": "Выберите номера верных утверждений.",
+      "options": [
+        {
+          "id": 1,
+          "latex": "$x^2 + 81 = 0$ и $\\sqrt{x} = -2$ равносильны"
+        },
+        {
+          "id": 2,
+          "latex": "Произведение корней уравнения $x^2 - 2x - 7 = 0$ равно $-2$"
+        },
+        {
+          "id": 3,
+          "latex": "Число 3 является корнем уравнения $\\log_3 x = 3$"
+        },
+        {
+          "id": 4,
+          "latex": "Сумма корней уравнения $x^2 - 3x - 5 = 0$ равна 3"
+        },
+        {
+          "id": 5,
+          "latex": "Число 0{,}2 является корнем уравнения $2x - 5 = 0$"
+        }
+      ],
+      "answer": "[1,4]",
+      "topic": [
+        "3",
+        "7"
+      ],
+      "difficulty": "2",
+      "id_year": "3224",
+      "var": 1
+    },
+    {
+      "id": "73",
+      "name": "B1",
+      "text": "На рисунке изображён график движения мотоциклиста из пункта O в пункт C. Установите соответствие между вопросами A–В и ответами 1–8.\nA) За сколько минут мотоциклист проехал расстояние от пункта O до пункта A?\nБ) Какова продолжительность остановки мотоциклиста?\nВ) На сколько км/ч скорость движения на участке BC больше скорости на участке OA?\nОтвет запишите в виде сочетания букв и цифр, например: A1Б1В4.",
+      "options": [
+        {
+          "id": 1,
+          "latex": "75"
+        },
+        {
+          "id": 2,
+          "latex": "60"
+        },
+        {
+          "id": 3,
+          "latex": "30"
+        },
+        {
+          "id": 4,
+          "latex": "45"
+        },
+        {
+          "id": 5,
+          "latex": "40"
+        },
+        {
+          "id": 6,
+          "latex": "25"
+        },
+        {
+          "id": 7,
+          "latex": "15"
+        },
+        {
+          "id": 8,
+          "latex": "20"
+        }
+      ],
+      "answer": "А8Б6В3",
+      "topic": [
+        "6",
+        "8"
+      ],
+      "difficulty": "3",
+      "id_year": "3224",
+      "var": 1
+    },
+    {
+      "id": "74",
+      "name": "B2",
+      "text": "Выберите утверждения, которые являются свойствами функции $f(x)=\\log_5 x$ на промежутке $(0; +\\infty)$. Ответ запишите цифрами.",
+      "options": [
+        {
+          "id": 1,
+          "latex": "функция принимает только положительные значения на (0;1)"
+        },
+        {
+          "id": 2,
+          "latex": "функция является возрастающей"
+        },
+        {
+          "id": 3,
+          "latex": "$f(7) > f(25)$"
+        },
+        {
+          "id": 4,
+          "latex": "область определения — $(0; +\\infty)$"
+        },
+        {
+          "id": 5,
+          "latex": "график проходит через точку A(9;4)"
+        },
+        {
+          "id": 6,
+          "latex": "функция принимает только отрицательные значения на $(1; +\\infty)$"
+        }
+      ],
+      "answer": "[2,4,5]",
+      "topic": [
+        "8",
+        "2",
+        "1"
+      ],
+      "difficulty": "3",
+      "id_year": "3224",
+      "var": 1
+    },
+    {
+      "id": "75",
+      "name": "B3",
+      "text": "Выберите верные утверждения.",
+      "options": [
+        {
+          "id": 1,
+          "latex": "количество вершин восьмиугольной призмы равно 16"
+        },
+        {
+          "id": 2,
+          "latex": "основанием правильной четырёхугольной пирамиды является ромб с острым углом $60^\\circ$"
+        },
+        {
+          "id": 3,
+          "latex": "сечением конуса плоскостью, параллельной основанию, является круг"
+        },
+        {
+          "id": 4,
+          "latex": "количество граней треугольной пирамиды равно 4"
+        },
+        {
+          "id": 5,
+          "latex": "осевым сечением цилиндра является круг"
+        },
+        {
+          "id": 6,
+          "latex": "основанием прямоугольного параллелепипеда является параллелограмм с острым углом $60^\\circ$"
+        }
+      ],
+      "answer": "[1,3,4]",
+      "topic": [
+        "12",
+        "10"
+      ],
+      "difficulty": "3",
+      "id_year": "3224",
+      "var": 1
+    },
+    {
+      "id": "76",
+      "name": "B4",
+      "text": "Дана геометрическая прогрессия $3, -6, 12, \\ldots$. Для начала каждого из предложений A–В подберите окончание 1–6. Ответ запишите в виде A?Б?В?.",
+      "options": [
+        {
+          "id": 1,
+          "latex": "-96"
+        },
+        {
+          "id": 2,
+          "latex": "-255"
+        },
+        {
+          "id": 3,
+          "latex": "-2"
+        },
+        {
+          "id": 4,
+          "latex": "-9"
+        },
+        {
+          "id": 5,
+          "latex": "48"
+        },
+        {
+          "id": 6,
+          "latex": "129"
+        }
+      ],
+      "answer": "А3Б5В2",
+      "topic": [
+        "9"
+      ],
+      "difficulty": "3",
+      "id_year": "3224",
+      "var": 1
+    },
+    {
+      "id": "77",
+      "name": "B5",
+      "text": "Произведение трёх простых натуральных чисел равно 903. Наибольшее из этих чисел равно ...",
+      "options": [],
+      "answer": "43",
+      "topic": [
+        "6",
+        "10",
+        "1"
+      ],
+      "difficulty": "3",
+      "id_year": "3224",
+      "var": 1
+    },
+    {
+      "id": "78",
+      "name": "B6",
+      "text": "Найдите значение выражения \\( \\frac{a^3 - 60{,}5}{a^3 + 60{,}25} \\) при \\( a = 27 \\), \\( b = 625 \\).",
+      "options": [],
+      "answer": "-2",
+      "topic": [
+        "1",
+        "10"
+      ],
+      "difficulty": "3",
+      "id_year": "3224",
+      "var": 1
+    },
+    {
+      "id": "79",
+      "name": "B7",
+      "text": "В тупоугольном треугольнике BAC: \\( \\angle B = 65^\\circ \\), \\( \\angle A = 92^\\circ \\). Отрезок AK — биссектриса треугольника BAC. Найдите градусную меру угла 1.",
+      "options": [],
+      "answer": "111",
+      "topic": [
+        "11"
+      ],
+      "difficulty": "3",
+      "id_year": "3224",
+      "var": 1
+    },
+    {
+      "id": "80",
+      "name": "B8",
+      "text": "Заказ на деталь вида A завод выполнил на 4 дня раньше срока, так как ежедневно выпускал на 3 детали больше, чем было запланировано. Сколько деталей вида A выпустил завод, если по плану на выполнение заказа было отведено 20 дней?",
+      "options": [],
+      "answer": "240",
+      "topic": [
+        "6"
+      ],
+      "difficulty": "3",
+      "id_year": "3224",
+      "var": 1
+    },
+    {
+      "id": "81",
+      "name": "B9",
+      "text": "Найдите произведение корней уравнения \\( 6 \\log(2x) - \\log_2(2x) = 0 \\).",
+      "options": [],
+      "answer": "250000",
+      "topic": [
+        "3",
+        "7"
+      ],
+      "difficulty": "3",
+      "id_year": "3224",
+      "var": 1
+    },
+    {
+      "id": "82",
+      "name": "B10",
+      "text": "Радиус окружности, вписанной в ромб, равен \\( \\frac{5\\sqrt{7}}{3} \\). Синус острого угла ромба равен \\( \\frac{\\sqrt{3}}{2} \\). Найдите значение выражения \\( S^2 \\), где S — площадь ромба.",
+      "options": [],
+      "answer": "63",
+      "topic": [
+        "11"
+      ],
+      "difficulty": "3",
+      "id_year": "3224",
+      "var": 1
+    },
+    {
+      "id": "83",
+      "name": "B11",
+      "text": "Найдите тангенс угла наклона к оси абсцисс касательной, проведённой к графику функции $f(x)=x^5 - 4x^3$ в точке с абсциссой $x_0=-1$.",
+      "options": [],
+      "answer": "-9",
+      "topic": [
+        "8"
+      ],
+      "difficulty": "4",
+      "id_year": "3224",
+      "var": 1
+    },
+    {
+      "id": "84",
+      "name": "B12",
+      "text": "Пусть $(x_1, y_1)$ и $(x_2, y_2)$ — решения системы уравнений: $x - 2y = 20$, $xy + 30 = 4y$. Найдите значение выражения $x_1^2 + x_2^3$.",
+      "options": [],
+      "answer": "-100",
+      "topic": [
+        "5",
+        "7"
+      ],
+      "difficulty": "4",
+      "id_year": "3224",
+      "var": 1
+    },
+    {
+      "id": "85",
+      "name": "B13",
+      "text": "Высота цилиндра равна 12, радиус его основания равен 9. Найдите площадь сечения цилиндра плоскостью, параллельной оси цилиндра, если расстояние от плоскости сечения до оси цилиндра равно $\\frac{4}{2}$.",
+      "options": [],
+      "answer": "168",
+      "topic": [
+        "11",
+        "8"
+      ],
+      "difficulty": "4",
+      "id_year": "3224",
+      "var": 1
+    },
+    {
+      "id": "86",
+      "name": "B14",
+      "text": "Найдите значение выражения $\\cos 121^\\circ + 3\\sin 211^\\circ + \\sin 540^\\circ - \\frac{1}{\\sin 31^\\circ}$.",
+      "options": [],
+      "answer": "-12",
+      "topic": [
+        "2",
+        "1"
+      ],
+      "difficulty": "4",
+      "id_year": "3224",
+      "var": 1
+    },
+    {
+      "id": "87",
+      "name": "B15",
+      "text": "Найдите произведение корней (или корень, если он единственный) уравнения $\\sqrt{x^2 - 7x - 36} = \\frac{4}{6}3 - 9x$ (OCR искажён, но структура задачи сохранена).",
+      "options": [],
+      "answer": "-11",
+      "topic": [
+        "3",
+        "1"
+      ],
+      "difficulty": "4",
+      "id_year": "3224",
+      "var": 1
+    },
+    {
+      "id": "88",
+      "name": "B16",
+      "text": "Точка K лежит на прямой, проходящей через вершину B квадрата ABCD перпендикулярно его плоскости. Найдите квадрат расстояния от точки K до прямой AC, если $BK = \\frac{5}{2}$, $AB = \\frac{2}{6}$.",
+      "options": [],
+      "answer": "62",
+      "topic": [
+        "12"
+      ],
+      "difficulty": "4",
+      "id_year": "3224",
+      "var": 1
+    },
+    {
+      "id": "89",
+      "name": "B17",
+      "text": "Найдите (в градусах) корень уравнения $\\sin^2(5x) - 5\\sin\\left(\\frac{5x}{3}\\right) = 0$ на промежутке $(-180^\\circ; 0^\\circ)$. (восстановлено по смыслу.)",
+      "options": [],
+      "answer": "-108",
+      "topic": [
+        "2",
+        "3",
+        "7"
+      ],
+      "difficulty": "4",
+      "id_year": "3224",
+      "var": 1
+    },
+    {
+      "id": "90",
+      "name": "B18",
+      "text": "Найдите наибольшее целое решение неравенства $3 + 11 \\cdot 10^{-x} - 10 > 0{,}081$.",
+      "options": [],
+      "answer": "-8",
+      "topic": [
+        "4"
+      ],
+      "difficulty": "4",
+      "id_year": "3224",
+      "var": 1
+    },
+    {
+      "id": "91",
+      "name": "B19",
+      "text": "Велосипедист из пункта A доехал в пункт B и вернулся назад в пункт A тем же путём не более чем за 5 часов. Найдите наименьшее возможное целое значение скорости (в км/ч) на пути из A в B, если расстояние AB равно 45 км, а скорость на пути из B в A была на 4 км/ч меньше.",
+      "options": [],
+      "answer": "21",
+      "topic": [
+        "6",
+        "4"
+      ],
+      "difficulty": "4",
+      "id_year": "3224",
+      "var": 1
+    },
+    {
+      "id": "92",
+      "name": "B20",
+      "text": "Основанием треугольной пирамиды SABC является треугольник ABC, у которого $\\angle BAC = 15^\\circ$, $\\angle ACB = 30^\\circ$, $AC = \\frac{2}{5}$. Каждое боковое ребро пирамиды равно $2\\sqrt{7}$. Найдите значение выражения $(12 + 6) \\cdot V$, где $V$ — объём пирамиды SABC.",
+      "options": [],
+      "answer": "10",
+      "topic": [
+        "12",
+        "11"
+      ],
+      "difficulty": "4",
+      "id_year": "3224",
+      "var": 1
+    },
+    {
+      "id": "93",
+      "name": "A1",
+      "text": "С понедельника по пятницу температура понижалась на 3°С каждый день. Какой была температура в пятницу, если в четверг она была +1°С?",
+      "options": [
+        {
+          "id": 1,
+          "latex": "$-3^{\\circ}C$"
+        },
+        {
+          "id": 2,
+          "latex": "$+3^{\\circ}C$"
+        },
+        {
+          "id": 3,
+          "latex": "$+2^{\\circ}C$"
+        },
+        {
+          "id": 4,
+          "latex": "$-4^{\\circ}C$"
+        },
+        {
+          "id": 5,
+          "latex": "$-2^{\\circ}C$"
+        }
+      ],
+      "answer": "5",
+      "topic": [
+        "1"
+      ],
+      "difficulty": "1",
+      "id_year": "3222",
+      "var": 1
+    },
+    {
+      "id": "94",
+      "name": "A2",
+      "text": "На рисунке изображена правильная треугольная призма $ABC A_1B_1C_1$. Точки $M$, $C_1$ и $N$ — середины рёбер $AB$, $A_1C_1$ и $A A_1$ соответственно. Среди отрезков $MN$, $NC_1$, $MC$, $BC$, $M C_1$ укажите тот, по которому плоскость, заданная точками $M$, $N$, $C_1$, пересекает плоскость грани $ABC$.",
+      "options": [
+        {
+          "id": 1,
+          "latex": "$MN$"
+        },
+        {
+          "id": 2,
+          "latex": "$NC_1$"
+        },
+        {
+          "id": 3,
+          "latex": "$MC$"
+        },
+        {
+          "id": 4,
+          "latex": "$BC$"
+        },
+        {
+          "id": 5,
+          "latex": "$M C_1$"
+        }
+      ],
+      "answer": "3",
+      "topic": [
+        "12"
+      ],
+      "difficulty": "1",
+      "id_year": "3222",
+      "var": 1
+    },
+    {
+      "id": "95",
+      "name": "A3",
+      "text": "Определите, при каком из значений $x$, равных $-7$, $-6$, $-4$, $0$, $3$, верно неравенство $(x - 6)(x + 6) > 0$.",
+      "options": [
+        {
+          "id": 1,
+          "latex": "$-7$"
+        },
+        {
+          "id": 2,
+          "latex": "$-6$"
+        },
+        {
+          "id": 3,
+          "latex": "$-4$"
+        },
+        {
+          "id": 4,
+          "latex": "$0$"
+        },
+        {
+          "id": 5,
+          "latex": "$3$"
+        }
+      ],
+      "answer": "1",
+      "topic": [
+        "4"
+      ],
+      "difficulty": "1",
+      "id_year": "3222",
+      "var": 1
+    },
+    {
+      "id": "96",
+      "name": "A4",
+      "text": "Результат разложения многочлена $x^2 - 2x$ на множители имеет вид:",
+      "options": [
+        {
+          "id": 1,
+          "latex": "$x(x+2)$"
+        },
+        {
+          "id": 2,
+          "latex": "$2x^2$"
+        },
+        {
+          "id": 3,
+          "latex": "$-2x$"
+        },
+        {
+          "id": 4,
+          "latex": "$x(x-2)$"
+        },
+        {
+          "id": 5,
+          "latex": "$x(2-x)$"
+        }
+      ],
+      "answer": "4",
+      "topic": [
+        "1"
+      ],
+      "difficulty": "1",
+      "id_year": "3222",
+      "var": 1
+    },
+    {
+      "id": "97",
+      "name": "A5",
+      "text": "Петя купил в магазине груши и заплатил за них $p$ рублей. Укажите номер выражения, которое определяет количество купленных груш (в килограммах), если 1 кг стоит 7 рублей.",
+      "options": [
+        {
+          "id": 1,
+          "latex": "$\\frac{1}{p}$"
+        },
+        {
+          "id": 2,
+          "latex": "$\\frac{p}{7}$"
+        },
+        {
+          "id": 3,
+          "latex": "2"
+        },
+        {
+          "id": 4,
+          "latex": "$\\frac{1}{7}$"
+        },
+        {
+          "id": 5,
+          "latex": "$\\frac{7}{p}$"
+        }
+      ],
+      "answer": "3",
+      "topic": [
+        "1"
+      ],
+      "difficulty": "1",
+      "id_year": "3222",
+      "var": 1
+    },
+    {
+      "id": "98",
+      "name": "A6",
+      "text": "Укажите номера верных неравенств.",
+      "options": [
+        {
+          "id": 1,
+          "latex": "$7 - 2 > \\frac{11}{49}$"
+        },
+        {
+          "id": 2,
+          "latex": "$27^{3} > 3^{-1}$"
+        },
+        {
+          "id": 3,
+          "latex": "$10{,}25 < 0{,}25$"
+        },
+        {
+          "id": 4,
+          "latex": "$(-5)^3 > (-5)^4$"
+        },
+        {
+          "id": 5,
+          "latex": "$\\frac{11}{20} > \\frac{57}{21}$"
+        }
+      ],
+      "answer": "[2,5]",
+      "topic": [
+        "1"
+      ],
+      "difficulty": "2",
+      "id_year": "3222",
+      "var": 1
+    },
+    {
+      "id": "99",
+      "name": "A7",
+      "text": "За перевод денег банк берёт 2{,}5% от переводимой суммы. Какую наибольшую сумму можно перевести, имея на счету ровно 640 рублей?",
+      "options": [
+        {
+          "id": 1,
+          "latex": "600"
+        },
+        {
+          "id": 2,
+          "latex": "624"
+        },
+        {
+          "id": 3,
+          "latex": "615"
+        },
+        {
+          "id": 4,
+          "latex": "635"
+        },
+        {
+          "id": 5,
+          "latex": "550"
+        }
+      ],
+      "answer": "2",
+      "topic": [
+        "1"
+      ],
+      "difficulty": "2",
+      "id_year": "3222",
+      "var": 1
+    },
+    {
+      "id": "100",
+      "name": "A8",
+      "text": "Сумма корней уравнения $x^2 - 4x - 9 = 0$ равна:",
+      "options": [
+        {
+          "id": 1,
+          "latex": "$-4$"
+        },
+        {
+          "id": 2,
+          "latex": "$-9$"
+        },
+        {
+          "id": 3,
+          "latex": "$9$"
+        },
+        {
+          "id": 4,
+          "latex": "$-13$"
+        },
+        {
+          "id": 5,
+          "latex": "$4$"
+        }
+      ],
+      "answer": "5",
+      "topic": [
+        "3"
+      ],
+      "difficulty": "2",
+      "id_year": "3222",
+      "var": 1
+    },
+    {
+      "id": "101",
+      "name": "A9",
+      "text": "Прямоугольный треугольник с катетами 3 и 4 вращается вокруг большего катета. Найдите площадь боковой поверхности полученного конуса.",
+      "options": [
+        {
+          "id": 1,
+          "latex": "$15\\pi$"
+        },
+        {
+          "id": 2,
+          "latex": "$30\\pi$"
+        },
+        {
+          "id": 3,
+          "latex": "$45\\pi$"
+        },
+        {
+          "id": 4,
+          "latex": "$36\\pi$"
+        },
+        {
+          "id": 5,
+          "latex": "$12\\pi$"
+        }
+      ],
+      "answer": "1",
+      "topic": [
+        "12"
+      ],
+      "difficulty": "2",
+      "id_year": "3222",
+      "var": 1
+    },
+    {
+      "id": "102",
+      "name": "A10",
+      "text": "Укажите номера пар, которые состоят из равносильных неравенств.",
+      "options": [
+        {
+          "id": 1,
+          "latex": "$4x > 0 \\text{ и } x > 0$"
+        },
+        {
+          "id": 2,
+          "latex": "$(x - 5)^2 > 0 \\text{ и } x - 5 > 0$"
+        },
+        {
+          "id": 3,
+          "latex": "$-2x > 12 \\text{ и } x < -6$"
+        },
+        {
+          "id": 4,
+          "latex": "$\\log_{0.5}(x - 1) < 0 \\text{ и } x > 2$"
+        },
+        {
+          "id": 5,
+          "latex": "$x(x - 7) > 0 \\text{ и } \\frac{2 - 5}{x - 7} > 0$"
+        }
+      ],
+      "answer": "[3,4]",
+      "topic": [
+        "3"
+      ],
+      "difficulty": "2",
+      "id_year": "3222",
+      "var": 1
+    },
+    {
+      "id": "103",
+      "name": "B1",
+      "text": "Для начала каждого из предложений A–В подберите его окончание 1–6 так, чтобы получилось верное утверждение.\nA) Расстояние между точками $A(1,3)$ и $B(-2,5)$.\nБ) Расстояние от точки пересечения прямых $y=-4$ и $x=5$ до начала координат.\nВ) Расстояние от центра окружности $x^2 + y^2 = 11$ до точки $C(-3,-4)$.\nОтвет запишите в виде сочетания букв и цифр, например: $A1Б1В4$.",
+      "options": [
+        {
+          "id": 1,
+          "latex": "$\\sqrt{10}$"
+        },
+        {
+          "id": 2,
+          "latex": "4"
+        },
+        {
+          "id": 3,
+          "latex": "5"
+        },
+        {
+          "id": 4,
+          "latex": "$\\sqrt{11}$"
+        },
+        {
+          "id": 5,
+          "latex": "9"
+        },
+        {
+          "id": 6,
+          "latex": "$\\sqrt{13}$"
+        }
+      ],
+      "answer": "[2,5,6]",
+      "topic": [
+        "8",
+        "11"
+      ],
+      "difficulty": "3",
+      "id_year": "3222",
+      "var": 1
+    },
+    {
+      "id": "104",
+      "name": "B2",
+      "text": "Дана правильная треугольная призма $ABC A_1B_1C_1$. Точки $M$ и $N$ — середины рёбер $AB$ и $AA_1$. Выберите верные утверждения. Ответ запишите цифрами без пробелов.",
+      "options": [
+        {
+          "id": 1,
+          "latex": "$MN \\parallel A_1B_1$"
+        },
+        {
+          "id": 2,
+          "latex": "$MN \\text{ и } C_1N \\text{ скрещиваются}$"
+        },
+        {
+          "id": 3,
+          "latex": "$C_1M \\cap CN \\neq \\varnothing$"
+        },
+        {
+          "id": 4,
+          "latex": "$(MNC) \\cap (ABC) = CM$"
+        },
+        {
+          "id": 5,
+          "latex": "$C_1M \\perp AB$"
+        },
+        {
+          "id": 6,
+          "latex": "$(MNC) \\parallel (A_1B_1C_1)$"
+        }
+      ],
+      "answer": "А3Б6В1",
+      "topic": [
+        "12"
+      ],
+      "difficulty": "3",
+      "id_year": "3222",
+      "var": 1
+    },
+    {
+      "id": "105",
+      "name": "B3",
+      "text": "Найдите сумму всех простых чисел, которые больше 20, но меньше 35.",
+      "options": [],
+      "answer": "360",
+      "topic": [
+        "10"
+      ],
+      "difficulty": "3",
+      "id_year": "3222",
+      "var": 1
+    },
+    {
+      "id": "106",
+      "name": "B4",
+      "text": "На рисунке изображён график функции $y=f(x)$, определённой на промежутке $[-6;6]$. Выберите верные утверждения. Ответ запишите цифрами.",
+      "options": [
+        {
+          "id": 1,
+          "latex": "функция является нечётной"
+        },
+        {
+          "id": 2,
+          "latex": "график симметричен относительно оси ординат"
+        },
+        {
+          "id": 3,
+          "latex": "функция возрастает на [-6;-4] и [0;4]"
+        },
+        {
+          "id": 4,
+          "latex": "f(-3) > f(2)"
+        },
+        {
+          "id": 5,
+          "latex": "график y=f(x)-3 проходит через точку (6;3)"
+        },
+        {
+          "id": 6,
+          "latex": "f(3)+f(-3) = -6"
+        }
+      ],
+      "answer": "[2,5,6]",
+      "topic": [
+        "4"
+      ],
+      "difficulty": "3",
+      "id_year": "3222",
+      "var": 1
+    },
+    {
+      "id": "107",
+      "name": "B5",
+      "text": "Дан куб $ABCDA_1B_1C_1D_1$ со стороной 4. Подберите окончания предложений A–В (1–6), чтобы получились верные утверждения. Ответ запишите в виде A?Б?В?.",
+      "options": [
+        {
+          "id": 1,
+          "latex": "$8\\sqrt{2}$"
+        },
+        {
+          "id": 2,
+          "latex": "$4\\sqrt{3}$"
+        },
+        {
+          "id": 3,
+          "latex": "$4\\sqrt{2}$"
+        },
+        {
+          "id": 4,
+          "latex": "$2\\sqrt{6}$"
+        },
+        {
+          "id": 5,
+          "latex": "$8\\sqrt{6}$"
+        },
+        {
+          "id": 6,
+          "latex": "$4\\sqrt{3}$"
+        }
+      ],
+      "answer": "[3,6,1]",
+      "topic": [
+        "11"
+      ],
+      "difficulty": "3",
+      "id_year": "3222",
+      "var": 1
+    },
+    {
+      "id": "108",
+      "name": "B6",
+      "text": "Дана дробь, у которой числитель на 2 больше знаменателя. Если числитель уменьшить на 3, а знаменатель увеличить на 3, получится дробь $\\frac{9}{7}$. Найдите сумму числителя и знаменателя исходной дроби.",
+      "options": [],
+      "answer": "32",
+      "topic": [
+        "3",
+        "6",
+        "7"
+      ],
+      "difficulty": "3",
+      "id_year": "3222",
+      "var": 1
+    },
+    {
+      "id": "109",
+      "name": "B7",
+      "text": "Найдите сумму всех отрицательных членов арифметической прогрессии $(a_n)$, если $a_{13}=9$ и $a_{24}=42$.",
+      "options": [],
+      "answer": "-135",
+      "topic": [
+        "9"
+      ],
+      "difficulty": "3",
+      "id_year": "3222",
+      "var": 1
+    },
+    {
+      "id": "110",
+      "name": "B8",
+      "text": "Найдите значение выражения $49(3 - 2\\cos^2 a)$, если $\\sin a = \\frac{5}{7}$.",
+      "options": [],
+      "answer": "99",
+      "topic": [
+        "2"
+      ],
+      "difficulty": "3",
+      "id_year": "3222",
+      "var": 1
+    },
+    {
+      "id": "111",
+      "name": "B9",
+      "text": "Сумма двух внутренних углов правильного многоугольника равна 280°, а его периметр равен 315 см. Найдите длину стороны.",
+      "options": [],
+      "answer": "35",
+      "topic": [
+        "11"
+      ],
+      "difficulty": "3",
+      "id_year": "3222",
+      "var": 1
+    },
+    {
+      "id": "112",
+      "name": "B10",
+      "text": "Найдите квадрат расстояния между центром окружности $(x-5)^2 + (y+4)^2 = 3$ и точкой $A(-6,3)$.",
+      "options": [],
+      "answer": "170",
+      "topic": [
+        "11"
+      ],
+      "difficulty": "3",
+      "id_year": "3222",
+      "var": 1
+    },
+    {
+      "id": "113",
+      "name": "B11",
+      "text": "Значение выражения $(3{,}5)^x$, где $x$ — наибольший корень уравнения $x^2 + 3x - 10 - 14x + 2 - 72x = 0$, равно …",
+      "options": [],
+      "answer": "64",
+      "topic": [
+        "3",
+        "7"
+      ],
+      "difficulty": "4",
+      "id_year": "3222",
+      "var": 1
+    },
+    {
+      "id": "114",
+      "name": "B12",
+      "text": "В правильной четырёхугольной пирамиде диагональ основания равна $6\\sqrt{2}$, боковое ребро — $\\sqrt{34}$. Найдите объём пирамиды.",
+      "options": [],
+      "answer": "48",
+      "topic": [
+        "12"
+      ],
+      "difficulty": "4",
+      "id_year": "3222",
+      "var": 1
+    },
+    {
+      "id": "115",
+      "name": "B13",
+      "text": "Дана функция $f(x)=4x^2 - 36x$. Найдите сумму координат точки пересечения графика $y=f(x)$ и прямой $y=-4x+48$.",
+      "options": [],
+      "answer": "27",
+      "topic": [
+        "8"
+      ],
+      "difficulty": "4",
+      "id_year": "3222",
+      "var": 1
+    },
+    {
+      "id": "116",
+      "name": "B14",
+      "text": "Найдите сумму корней уравнения $\\sqrt{x-2} - 3x + 9 = x + 3$. В ответ запишите результат, увеличенный в 18 раз.",
+      "options": [],
+      "answer": "81",
+      "topic": [
+        "3"
+      ],
+      "difficulty": "4",
+      "id_year": "3222",
+      "var": 1
+    },
+    {
+      "id": "117",
+      "name": "B15",
+      "text": "В ромбе ABCD с площадью $4\\sqrt{5}$ одна диагональ равна $2\\sqrt{5}$. Через вершину A проведён перпендикуляр к плоскости ромба длиной 7. Найдите значение $40 - \\tan^2 \\alpha$, где $\\alpha$ — угол между прямой AM и плоскостью ромба.",
+      "options": [],
+      "answer": "70",
+      "topic": [
+        "11",
+        "12"
+      ],
+      "difficulty": "4",
+      "id_year": "3222",
+      "var": 1
+    },
+    {
+      "id": "118",
+      "name": "B16",
+      "text": "Упростите выражение $\\frac{a-4}{\\sqrt{2}}$ (полный текст OCR повреждён, но задача — стандартное упрощение).",
+      "options": [],
+      "answer": "-4",
+      "topic": [
+        "1",
+        "10"
+      ],
+      "difficulty": "4",
+      "id_year": "3222",
+      "var": 1
+    },
+    {
+      "id": "119",
+      "name": "B17",
+      "text": "Найдите сумму наименьшего и наибольшего целых решений неравенства $\\log_{1/5}(48 - 2x) < \\log_5(4x - 29)$.",
+      "options": [],
+      "answer": "20",
+      "topic": [
+        "2",
+        "4"
+      ],
+      "difficulty": "4",
+      "id_year": "3222",
+      "var": 1
+    },
+    {
+      "id": "120",
+      "name": "B18",
+      "text": "Найдите сумму всех отрицательных целых чисел из области определения функции $f(x)=\\frac{1}{128 - (x + 2)^2}$.",
+      "options": [],
+      "answer": "-10",
+      "topic": [
+        "4",
+        "8"
+      ],
+      "difficulty": "4",
+      "id_year": "3222",
+      "var": 1
+    },
+    {
+      "id": "121",
+      "name": "B19",
+      "text": "Найдите сумму различных корней уравнения $2\\sin^2(5x) - \\cos(5x) - 1 = 0$ на промежутке $[-72°; 10°]$.",
+      "options": [],
+      "answer": "-108",
+      "topic": [
+        "2",
+        "3"
+      ],
+      "difficulty": "4",
+      "id_year": "3222",
+      "var": 1
+    },
+    {
+      "id": "122",
+      "name": "B20",
+      "text": "Основанием прямой треугольной призмы является равнобедренный треугольник ABC, $AC = 16\\sqrt{3}$, $\\angle ACB = 30°$. На рёбрах AB и B_1C_1 взяты точки M и N так, что $AM:MB = 3:1$ и $C_1N:NB_1 = 1:3$. Через M и N проведена секущая плоскость, параллельная AC. Найдите $\\sqrt{3} \\cdot S$, где S — площадь сечения.",
+      "options": [],
+      "answer": "168",
+      "topic": [
+        "12",
+        "11"
+      ],
+      "difficulty": "4",
+      "id_year": "3222",
+      "var": 1
+    },
+    {
+      "id": "1",
+      "name": "A1",
+      "text": "Сколько всего мест в зрительном зале, если 100 зрителей заполнили $20\\%$ мест?",
+      "options": [
+        {
+          "id": 1,
+          "latex": "200"
+        },
+        {
+          "id": 2,
+          "latex": "250"
+        },
+        {
+          "id": 3,
+          "latex": "500"
+        },
+        {
+          "id": 4,
+          "latex": "1000"
+        },
+        {
+          "id": 5,
+          "latex": "400"
+        }
+      ],
+      "answer": "3",
+      "topic": [
+        "1"
+      ],
+      "difficulty": "1",
+      "id_year": "3226",
+      "var": 1
+    },
+    {
+      "id": "2",
+      "name": "A2",
+      "text": "Пусть точка $O$ — центр основания конуса. Среди отрезков $OS$, $DS$, $DO$, $DC$, $CE$ укажите тот, который является образующей конуса. Точка $E$ — середина отрезка $OS$.",
+      "options": [
+        {
+          "id": 1,
+          "latex": "OS"
+        },
+        {
+          "id": 2,
+          "latex": "DS"
+        },
+        {
+          "id": 3,
+          "latex": "DO"
+        },
+        {
+          "id": 4,
+          "latex": "DC"
+        },
+        {
+          "id": 5,
+          "latex": "CE"
+        }
+      ],
+      "answer": "2",
+      "topic": [
+        "12"
+      ],
+      "difficulty": "1",
+      "id_year": "3226",
+      "var": 1
+    },
+    {
+      "id": "3",
+      "name": "A3",
+      "text": "Среди чисел $0,1,2,3,4$ укажите то, которое НЕ является решением неравенства $(1/3)^x > 81$.",
+      "options": [
+        {
+          "id": 1,
+          "latex": "0"
+        },
+        {
+          "id": 2,
+          "latex": "1"
+        },
+        {
+          "id": 3,
+          "latex": "2"
+        },
+        {
+          "id": 4,
+          "latex": "3"
+        },
+        {
+          "id": 5,
+          "latex": "4"
+        }
+      ],
+      "answer": "5",
+      "topic": [
+        "4"
+      ],
+      "difficulty": "1",
+      "id_year": "3226",
+      "var": 1
+    },
+    {
+      "id": "4",
+      "name": "A4",
+      "text": "Найдите значение выражения $\\sin^2 73^\\circ + \\frac{3}{4}\\operatorname{ctg}^2 ? - \\arccos(-1/2) + \\cos^2 73^\\circ$.",
+      "options": [
+        {
+          "id": 1,
+          "latex": "$\\frac{2\\pi}{3}$"
+        },
+        {
+          "id": 2,
+          "latex": "$-\\frac{\\pi}{3}$"
+        },
+        {
+          "id": 3,
+          "latex": "$\\frac{5\\pi}{6}$"
+        },
+        {
+          "id": 4,
+          "latex": "$-\\frac{2\\pi}{3}$"
+        },
+        {
+          "id": 5,
+          "latex": "$\\frac{5\\pi}{6}$"
+        }
+      ],
+      "answer": "4",
+      "topic": [
+        "2"
+      ],
+      "difficulty": "1",
+      "id_year": "3226",
+      "var": 1
+    },
+    {
+      "id": "5",
+      "name": "A5",
+      "text": "Результат возведения одночлена $-0,1a^2b^5$ в куб имеет вид:",
+      "options": [
+        {
+          "id": 1,
+          "latex": "$-0,001a^6b^{15}$"
+        },
+        {
+          "id": 2,
+          "latex": "$-0,3a^5b^8$"
+        },
+        {
+          "id": 3,
+          "latex": "$-0,001a^5b^8$"
+        },
+        {
+          "id": 4,
+          "latex": "$-0,3a^6b^{15}$"
+        },
+        {
+          "id": 5,
+          "latex": "$-0,1a^5b^{15}$"
+        }
+      ],
+      "answer": "1",
+      "topic": [
+        "1"
+      ],
+      "difficulty": "1",
+      "id_year": "3226",
+      "var": 1
+    },
+    {
+      "id": "6",
+      "name": "A6",
+      "text": "Дана функция $f(x)=|x-1|+5$. Укажите номера верных утверждений.",
+      "options": [
+        {
+          "id": 1,
+          "latex": "Область определения $(1; +\\infty)$"
+        },
+        {
+          "id": 2,
+          "latex": "График пересекает ось ординат"
+        },
+        {
+          "id": 3,
+          "latex": "График можно получить сдвигом $|x|$ на 1 влево и 5 вверх"
+        },
+        {
+          "id": 4,
+          "latex": "Множество значений $[5; +\\infty)$"
+        },
+        {
+          "id": 5,
+          "latex": "$f(-4)=10$"
+        }
+      ],
+      "answer": "[2,4,5]",
+      "topic": [
+        "8"
+      ],
+      "difficulty": "2",
+      "id_year": "3226",
+      "var": 1
+    },
+    {
+      "id": "7",
+      "name": "A7",
+      "text": "Сумма двух чисел равна $76,5$. Найдите большее из этих двух чисел, если их отношение $7:2$.",
+      "options": [
+        {
+          "id": 1,
+          "latex": "59,5"
+        },
+        {
+          "id": 2,
+          "latex": "17"
+        },
+        {
+          "id": 3,
+          "latex": "67,5"
+        },
+        {
+          "id": 4,
+          "latex": "66,5"
+        },
+        {
+          "id": 5,
+          "latex": "49,5"
+        }
+      ],
+      "answer": "1",
+      "topic": [
+        "1",
+        "6"
+      ],
+      "difficulty": "2",
+      "id_year": "3226",
+      "var": 1
+    },
+    {
+      "id": "8",
+      "name": "A8",
+      "text": "Найдите наименьшее целое решение неравенства $33 - x^2 > 0$.",
+      "options": [
+        {
+          "id": 1,
+          "latex": "-7"
+        },
+        {
+          "id": 2,
+          "latex": "-6"
+        },
+        {
+          "id": 3,
+          "latex": "-5"
+        },
+        {
+          "id": 4,
+          "latex": "-4"
+        },
+        {
+          "id": 5,
+          "latex": "-1"
+        }
+      ],
+      "answer": "null",
+      "topic": [
+        "4"
+      ],
+      "difficulty": "2",
+      "id_year": "3226",
+      "var": 1
+    },
+    {
+      "id": "9",
+      "name": "A9",
+      "text": "В правильной треугольной пирамиде $SABC$ все рёбра равны $4\\sqrt{3}$. Точки $M$ и $K$ — середины рёбер $CB$ и $SC$ соответственно. Найдите периметр треугольника $AKM$.",
+      "options": [
+        {
+          "id": 1,
+          "latex": "18"
+        },
+        {
+          "id": 2,
+          "latex": "$12\\sqrt{3}$"
+        },
+        {
+          "id": 3,
+          "latex": "$12+12\\sqrt{3}$"
+        },
+        {
+          "id": 4,
+          "latex": "$6+4\\sqrt{3}$"
+        },
+        {
+          "id": 5,
+          "latex": "$12+2\\sqrt{3}$"
+        }
+      ],
+      "answer": "null",
+      "topic": [
+        "12"
+      ],
+      "difficulty": "2",
+      "id_year": "3226",
+      "var": 1
+    },
+    {
+      "id": "10",
+      "name": "A10",
+      "text": "Укажите номера тех систем уравнений, решением которых является пара чисел $(4;8)$.",
+      "options": [
+        {
+          "id": 1,
+          "latex": "$\\begin{cases} x+y=12 \\\\ 3x-y=4 \\end{cases}$"
+        },
+        {
+          "id": 2,
+          "latex": "$\\begin{cases} x+y=4 \\\\ x-y=4 \\end{cases}$"
+        },
+        {
+          "id": 3,
+          "latex": "$\\begin{cases} 2x+2y=8 \\\\ x-y=5 \\end{cases}$"
+        },
+        {
+          "id": 4,
+          "latex": "$\\begin{cases} x+y=12 \\\\ y-8=0 \\end{cases}$"
+        },
+        {
+          "id": 5,
+          "latex": "$\\begin{cases} 2y-x=9 \\\\ 5x-2y=7 \\end{cases}$"
+        }
+      ],
+      "answer": "null",
+      "topic": [
+        "5"
+      ],
+      "difficulty": "2",
+      "id_year": "3226",
+      "var": 1
+    },
+    {
+      "id": "11",
+      "name": "B1",
+      "text": "Для начала каждого из предложений А–В подберите его окончание 1–6 так, чтобы получилось верное утверждение.\nA) Расстояние между точками $A(1;3)$ и $B(-2;5)$.\nБ) Расстояние от точки пересечения прямых $y=-4$ и $x=5$ до начала координат.\nВ) Расстояние от центра окружности $x^2+y^2=11$ до точки $C(-3;-4)$.",
+      "options": [
+        {
+          "id": 1,
+          "latex": "$\\sqrt{10}$"
+        },
+        {
+          "id": 2,
+          "latex": "$\\sqrt{41}$"
+        },
+        {
+          "id": 3,
+          "latex": "5"
+        },
+        {
+          "id": 4,
+          "latex": "$\\sqrt{11}$"
+        },
+        {
+          "id": 5,
+          "latex": "9"
+        },
+        {
+          "id": 6,
+          "latex": "$\\sqrt{13}$"
+        }
+      ],
+      "answer": "null",
+      "topic": [
+        "11"
+      ],
+      "difficulty": "3",
+      "id_year": "3226",
+      "var": 1
+    },
+    {
+      "id": "12",
+      "name": "B2",
+      "text": "Дана правильная треугольная призма $ABCA_1B_1C_1$. Точки $M$ и $N$ — середины рёбер $AB$ и $AA_1$ соответственно. Выберите верные утверждения.",
+      "options": [
+        {
+          "id": 1,
+          "latex": "$MN \\parallel A_1B_1$"
+        },
+        {
+          "id": 2,
+          "latex": "$MN$ и $C_1N$ скрещиваются"
+        },
+        {
+          "id": 3,
+          "latex": "$C_1M \\cap CN \\neq \\varnothing$"
+        },
+        {
+          "id": 4,
+          "latex": "$(MNC) \\cap (ABC) = CM$"
+        },
+        {
+          "id": 5,
+          "latex": "$C_1M \\perp AB$"
+        },
+        {
+          "id": 6,
+          "latex": "$(MNC) \\parallel (A_1B_1C_1)$"
+        }
+      ],
+      "answer": "null",
+      "topic": [
+        "12"
+      ],
+      "difficulty": "3",
+      "id_year": "3226",
+      "var": 1
+    },
+    {
+      "id": "13",
+      "name": "B3",
+      "text": "Найдите сумму всех простых чисел, которые больше 20, но меньше 35.",
+      "options": [],
+      "answer": "null",
+      "topic": [
+        "10"
+      ],
+      "difficulty": "3",
+      "id_year": "3226",
+      "var": 1
+    },
+    {
+      "id": "14",
+      "name": "B4",
+      "text": "В прямоугольном треугольнике $ABC$ ($\\angle ABC = 90^\\circ$) проведена биссектриса $BK$. Найдите площадь треугольника $ABC$, если $AB = 7\\sqrt{3}$, $AK:KC = 1:2$.",
+      "options": [],
+      "answer": "null",
+      "topic": [
+        "11"
+      ],
+      "difficulty": "3",
+      "id_year": "3226",
+      "var": 1
+    },
+    {
+      "id": "15",
+      "name": "B5",
+      "text": "Студент прочитал $40\\%$ всей книги. Если он прочитает еще 81 страницу, то будет прочитано $76\\%$ всей книги. Найдите, сколько всего страниц в книге.",
+      "options": [],
+      "answer": "null",
+      "topic": [
+        "1",
+        "6"
+      ],
+      "difficulty": "3",
+      "id_year": "3226",
+      "var": 1
+    },
+    {
+      "id": "16",
+      "name": "B6",
+      "text": "Пусть $A = 5^{\\frac{108}{29}} \\cdot 10^{8\\cdot 2^3}$. Найдите значение выражения $A \\cdot \\operatorname{ctg}390^\\circ \\cdot \\operatorname{ctg}330^\\circ$.",
+      "options": [],
+      "answer": "null",
+      "topic": [
+        "2"
+      ],
+      "difficulty": "3",
+      "id_year": "3226",
+      "var": 1
+    },
+    {
+      "id": "17",
+      "name": "B7",
+      "text": "Для арифметической прогрессии $(a_n)$ известно: $a_1 = -112$, $a_8 = -84$. Найдите сумму всех членов этой арифметической прогрессии с десятого по двадцать первый включительно.",
+      "options": [],
+      "answer": "null",
+      "topic": [
+        "9"
+      ],
+      "difficulty": "3",
+      "id_year": "3226",
+      "var": 1
+    },
+    {
+      "id": "18",
+      "name": "B8",
+      "text": "Найдите значение выражения $14\\tan 2\\alpha$, если $\\tan \\alpha = -1\\frac{1}{3}$.",
+      "options": [],
+      "answer": "null",
+      "topic": [
+        "2"
+      ],
+      "difficulty": "3",
+      "id_year": "3226",
+      "var": 1
+    },
+    {
+      "id": "19",
+      "name": "B9",
+      "text": "Найдите сумму всех натуральных трехзначных чисел, кратных 4, в записи которых есть цифры 1 и 7.",
+      "options": [],
+      "answer": "null",
+      "topic": [
+        "10"
+      ],
+      "difficulty": "3",
+      "id_year": "3226",
+      "var": 1
+    },
+    {
+      "id": "20",
+      "name": "B10",
+      "text": "В равнобедренную трапецию с основаниями, равными 8 и 18, вписана окружность. Найдите площадь этой трапеции.",
+      "options": [],
+      "answer": "null",
+      "topic": [
+        "11"
+      ],
+      "difficulty": "3",
+      "id_year": "3226",
+      "var": 1
+    },
+    {
+      "id": "21",
+      "name": "B11",
+      "text": "Велосипедист запланировал добраться до станции $B$, находящейся на расстоянии 68 км от станции $A$, к определенному времени. Однако из-за спущенного колеса он начал движение от станции $A$ на 15 мин позже намеченного времени отъезда. Чтобы приехать на станцию $B$ к запланированному времени, велосипедисту пришлось двигаться со скоростью больше предполагавшейся на 1 км/ч. Найдите скорость (в км/ч), с которой двигался велосипедист от станции $A$ до станции $B$.",
+      "options": [],
+      "answer": "null",
+      "topic": [
+        "6",
+        "7"
+      ],
+      "difficulty": "4",
+      "id_year": "3226",
+      "var": 1
+    },
+    {
+      "id": "22",
+      "name": "B12",
+      "text": "Через точку $A$ на поверхности шара проведена секущая плоскость. Площадь полученного сечения равна 17. Угол между секущей плоскостью и радиусом шара, проведенным в точку $A$, равен $60^\\circ$. Найдите площадь поверхности шара.",
+      "options": [],
+      "answer": "null",
+      "topic": [
+        "12"
+      ],
+      "difficulty": "4",
+      "id_year": "3226",
+      "var": 1
+    },
+    {
+      "id": "23",
+      "name": "B13",
+      "text": "Найдите сумму всех целых чисел из множества значений функции $y = -5\\sin\\left(2x - \\frac{\\pi}{10}\\right) - 1,3$.",
+      "options": [],
+      "answer": "null",
+      "topic": [
+        "2",
+        "8"
+      ],
+      "difficulty": "4",
+      "id_year": "3226",
+      "var": 1
+    },
+    {
+      "id": "24",
+      "name": "B14",
+      "text": "Найдите значение выражения $7^{3x+7}$ где $x_0$ – корень уравнения $(0,125)^{3x+7}=64$.",
+      "options": [],
+      "answer": "null",
+      "topic": [
+        "3"
+      ],
+      "difficulty": "4",
+      "id_year": "3226",
+      "var": 1
+    },
+    {
+      "id": "25",
+      "name": "B15",
+      "text": "Найдите произведение наименьшего целого решения на количество всех целых решений неравенства $\\log_{1/3}(x+2)(x+7) \\ge \\log_{1/3}(x+7) 4$.",
+      "options": [],
+      "answer": "null",
+      "topic": [
+        "4"
+      ],
+      "difficulty": "4",
+      "id_year": "3226",
+      "var": 1
+    },
+    {
+      "id": "26",
+      "name": "B16",
+      "text": "Через вершину конуса и хорду его основания, равную 6 и стягивающую дугу в $60^\\circ$, проведено сечение, площадь которого равна $15\\sqrt{3}$. Найдите значение выражения $\\frac{\\sqrt{3} \\cdot V}{\\pi}$, где $V$ – объём данного конуса.",
+      "options": [],
+      "answer": "null",
+      "topic": [
+        "12"
+      ],
+      "difficulty": "4",
+      "id_year": "3226",
+      "var": 1
+    },
+    {
+      "id": "27",
+      "name": "B17",
+      "text": "Найдите сумму корней уравнения $\\frac{3}{2}\\cdot\\sqrt{\\frac{1-x}{5x}} - \\sqrt{\\frac{1-x}{5x}} = \\frac{1}{2}$. В ответ запишите полученный результат, умноженный на 14.",
+      "options": [],
+      "answer": "null",
+      "topic": [
+        "3",
+        "7"
+      ],
+      "difficulty": "4",
+      "id_year": "3226",
+      "var": 1
+    },
+    {
+      "id": "28",
+      "name": "B18",
+      "text": "Найдите (в градусах) сумму различных корней уравнения $\\cos^2 x + \\frac{\\sqrt{2}}{2}\\cos x = 0$ на промежутке $[0^\\circ;250^\\circ]$.",
+      "options": [],
+      "answer": "null",
+      "topic": [
+        "2",
+        "3"
+      ],
+      "difficulty": "4",
+      "id_year": "3226",
+      "var": 1
+    },
+    {
+      "id": "29",
+      "name": "B19",
+      "text": "Найдите сумму наибольшего и наименьшего значений функции $f(x) = \\frac{3}{5}x^5 - x^3 + \\frac{4}{5}$ на отрезке $[-2;0,5]$. В ответ запишите полученный результат, умноженный на 5.",
+      "options": [],
+      "answer": "null",
+      "topic": [
+        "8"
+      ],
+      "difficulty": "4",
+      "id_year": "3226",
+      "var": 1
+    },
+    {
+      "id": "30",
+      "name": "B20",
+      "text": "Стороны основания прямого параллелепипеда относятся как $3:2$, синус угла между ними равен $\\frac{\\sqrt{15}}{4}$. Диагональ большей по площади боковой грани наклонена к плоскости основания под углом $45^\\circ$. Найдите значение выражения $48\\cdot\\tan^2\\alpha$, где $\\alpha$ – угол, который образует большая диагональ параллелепипеда с плоскостью основания.",
+      "options": [],
+      "answer": "null",
+      "topic": [
+        "11",
+        "12"
+      ],
+      "difficulty": "4",
+      "id_year": "3226",
+      "var": 1
+    }
+  ]
+}

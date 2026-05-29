@@ -1,0 +1,529 @@
+
+    {
+      "id_year": "drt_2022_var_1_A1",
+      "type": "answer_choice",
+      "name": "A1, ДРТ 2022",
+      "ids_chapter": [
+        "6_easy_1"
+      ],
+      "condition": "На рисунке изображены две окружности с центрами в точках В и D. Найдите длину отрезка CD, если AC = <MathRenderer formula='6\\sqrt{3}' />, BE = <MathRenderer formula='14\\sqrt{3}' />. <img className='w-[20%]' src='/classes/drt_2022/var_1/A1.PNG'></img>",
+      "options": [
+        "<MathRenderer formula='8\\sqrt{3}' />",
+        "<MathRenderer formula='10\\sqrt{3}' />",
+        "<MathRenderer formula='4\\sqrt{3}' />",
+        "<MathRenderer formula='7\\sqrt{3}' />",
+        "<MathRenderer formula='3\\sqrt{3}' />"
+      ],
+      "answer": "<MathRenderer formula='4\\sqrt{3}' />",
+      "solution": "в разработке",
+      "id": "5eab"
+    },
+    {
+      "id_year": "drt_2022_var_1_A2",
+      "type": "answer_choice",
+      "name": "A2, ДРТ 2022",
+      "ids_chapter": [
+        "1_easy_1"
+      ],
+      "condition": "Наибольшее целое число, принадлежащее отрезку <MathRenderer formula='\\left[ \\frac{\\log_3 27}{2}; \\frac{\\sqrt{121}}{3} \\right]' /> равно:",
+      "options": [
+        "3",
+        "2",
+        "4",
+        "5",
+        "1"
+      ],
+      "answer": "4",
+      "solution": "в разработке",
+      "id": "b70d"
+    },
+    {
+      "id_year": "drt_2022_var_1_A3",
+      "type": "answer_choice",
+      "name": "A3, ДРТ 2022",
+      "ids_chapter": [
+        "3_easy_1",
+        "5_easy_1"
+      ],
+      "condition": "Среди значений переменной x, равных <MathRenderer formula='\\frac{2\\pi}{3}' />; <MathRenderer formula='\\frac{5\\pi}{6}' />; <MathRenderer formula='\\frac{3\\pi}{4}' />; <MathRenderer formula='\\frac{4\\pi}{3}' />; 3π укажите то, при котором значение функции <MathRenderer formula='y = \\tg x' /> положительное.<br />",
+      "options": [
+        "<MathRenderer formula='\\frac{2\\pi}{3}' />",
+        "<MathRenderer formula='\\frac{5\\pi}{6}' />",
+        "<MathRenderer formula='\\frac{3\\pi}{4}' />",
+        "<MathRenderer formula='\\frac{4\\pi}{3}' />",
+        "3π"
+      ],
+      "answer": "<MathRenderer formula='\\frac{4\\pi}{3}' />",
+      "solution": "в разработке",
+      "id": "f786"
+    },
+    {
+      "id_year": "drt_2022_var_1_A4",
+      "type": "answer_choice",
+      "name": "A4, ДРТ 2022",
+      "ids_chapter": [
+        "8_easy_1"
+      ],
+      "condition": "Найдите сумму всех целых чисел, кратных 4, на промежутке (120; 135].",
+      "options": [
+        "256",
+        "384",
+        "404",
+        "260",
+        "896"
+      ],
+      "answer": "384",
+      "solution": "в разработке",
+      "id": "82ab"
+    },
+    {
+      "id_year": "drt_2022_var_1_A5",
+      "type": "answer_choice",
+      "name": "A5, ДРТ 2022",
+      "ids_chapter": [
+        "2_easy_1",
+        "5_easy_1"
+      ],
+      "condition": "Укажите номер уравнения, которое имеет корень, равный 3.",
+      "options": [
+        "<MathRenderer formula='x^2 = 3' />;",
+        "<MathRenderer formula='9x = 81' />; ",
+        "<MathRenderer formula='|x| + 3 = 0' />;",
+        "<MathRenderer formula='\\log_3(x - 3) = 0' />;",
+        "<MathRenderer formula='3x - 9 = \\frac{9x}{3} - 9' />."
+      ],
+      "answer": "<MathRenderer formula='3x - 9 = \\frac{9x}{3} - 9' />.",
+      "solution": "в разработке",
+      "id": "6f5c"
+    },
+    {
+      "id_year": "drt_2022_var_1_A6",
+      "type": "answer_choice",
+      "name": "A6, ДРТ 2022",
+      "ids_chapter": [
+        "1_easy_1"
+      ],
+      "condition": "Пусть a = 11,2. Значение выражения a², представленное в стандартном виде, равно:",
+      "options": [
+        "1,2544·10²",
+        "1,2544·10⁻²",
+        "1,2544·10⁴",
+        "1,2544·10⁻⁴",
+        "12,544·10¹"
+      ],
+      "answer": "1,2544·10²",
+      "solution": "в разработке",
+      "id": "8648"
+    },
+    {
+      "id_year": "drt_2022_var_1_A7",
+      "type": "answer_choice",
+      "name": "A7, ДРТ 2022",
+      "ids_chapter": [
+        "6_easy_1"
+      ],
+      "condition": "Дан треугольник ABC, в котором AM = 3,6. Используя данные рисунка, найдите длину стороны AC треугольника ABC. <img className='w-[20%]' src='/classes/drt_2022/var_1/A7.PNG'></img>",
+      "options": [
+        "9",
+        "8,2",
+        "10,6",
+        "10",
+        "11"
+      ],
+      "answer": "11",
+      "solution": "в разработке",
+      "id": "f2ae"
+    },
+    {
+      "id_year": "drt_2022_var_1_A8",
+      "type": "answer_choice",
+      "name": "A8, ДРТ 2022",
+      "ids_chapter": [
+        "8_easy_1"
+      ],
+      "condition": "Расстояние от пункта A до пункта B по реке плот проплыл за 12 часов, а катер - за 2 часа. Укажите номер формулы, которой связаны собственная скорость катера v<sub>k</sub> и скорость течения реки v<sub>p</sub>.",
+      "options": [
+        "v<sub>k</sub> = 4,5v<sub>p</sub>;",
+        "v<sub>k</sub> = 5v<sub>p</sub>;",
+        "v<sub>k</sub> = 4v<sub>p</sub>;",
+        "v<sub>k</sub> = 6v<sub>p</sub>;",
+        "v<sub>k</sub> = 5,5v<sub>p</sub>."
+      ],
+      "answer": "v<sub>k</sub> = 5v<sub>p</sub>;",
+      "solution": "в разработке",
+      "id": "0ce4"
+    },
+    {
+      "id_year": "drt_2022_var_1_A9",
+      "name": "A9, ДРТ 2022",
+      "type": "answer_choice",
+      "ids_chapter": [
+        "8_easy_1"
+      ],
+      "condition": "Анна, редактируя фотографию размерами 15 см в ширину и 21 см в высоту, уменьшила ширину фотографии на 5 см так, что отношение ширины к высоте новой фотографии не изменилось. Найдите высоту новой фотографии (в см).",
+      "options": [
+        "15 cм",
+        "13 cм",
+        "14 cм",
+        "16 cм",
+        "12 cм"
+      ],
+      "answer": "14 cм",
+      "solution": "в разработке",
+      "id": "cc24"
+    },
+    {
+      "id_year": "drt_2022_var_1_A10",
+      "name": "A10, ДРТ 2022",
+      "type": "answer_choice",
+      "ids_chapter": [
+        "3_normal_1"
+      ],
+      "condition": "Дана функция <MathRenderer formula='y = |x|' />. График функции <MathRenderer formula='y = g(x)' /> получен из графика функции <MathRenderer formula='y = |x|' /> сдвигом его вдоль оси абсцисс на 12 единиц влево. Найдите значение выражения <MathRenderer formula='g(-5) + g(1)' />.",
+      "options": [
+        "28",
+        "-18",
+        "30",
+        "72",
+        "20"
+      ],
+      "answer": "20",
+      "solution": "в разработке",
+      "id": "6eab"
+    },
+    {
+      "id_year": "drt_2022_var_1_A11",
+      "name": "A11, ДРТ 2022",
+      "type": "answer_choice",
+      "ids_chapter": [
+        "2_normal_1"
+      ],
+      "condition": "Найдите количество всех целых решений двойного неравенства <MathRenderer formula='0 < x^2 - 5x \\le 36' />",
+      "options": [
+        "9",
+        "8",
+        "10",
+        "2",
+        "4"
+      ],
+      "answer": "8",
+      "solution": "в разработке",
+      "id": "1cb7"
+    },
+    {
+      "id_year": "drt_2022_var_1_A12",
+      "name": "A12, ДРТ 2022",
+      "type": "multiple_choice",
+      "ids_chapter": [
+        "3_normal_1"
+      ],
+      "condition": "Среди чисел <MathRenderer formula='-\\sqrt{21}' />; <MathRenderer formula='-\\sqrt{37}' />; <MathRenderer formula='-\\sqrt{13}' />; <MathRenderer formula='-\\sqrt{53}' />; <MathRenderer formula='-\\sqrt{74}' /> выберите те, которые НЕ принадлежат множеству значений функции <MathRenderer formula='y = -(x-2)^2 - 6' />.",
+      "options": [
+        "<MathRenderer formula='-\\sqrt{21}' />",
+        "<MathRenderer formula='-\\sqrt{37}' />",
+        "<MathRenderer formula='-\\sqrt{13}' />",
+        "<MathRenderer formula='-\\sqrt{53}' />",
+        "<MathRenderer formula='-\\sqrt{74}' />"
+      ],
+      "answer": "<MathRenderer formula='-\\sqrt{21}' /><MathRenderer formula='-\\sqrt{13}' />",
+      "solution": "в разработке",
+      "id": "5153"
+    },
+    {
+      "id_year": "drt_2022_var_1_A13",
+      "name": "A13, ДРТ 2022",
+      "type": "answer_choice",
+      "ids_chapter": [
+        "1_normal_1"
+      ],
+      "condition": "Представьте многочлен <MathRenderer formula='5ab^2c + (-2abc) + 3b^2ca' /> в стандартном виде.",
+      "options": [
+        "-30ab²c",
+        "6a³b⁶c³",
+        "6ab²c",
+        "-30a³b⁶c³",
+        "6ac"
+      ],
+      "answer": "6ab²c",
+      "solution": "в разработке",
+      "id": "d3b7"
+    },
+    {
+      "id_year": "drt_2022_var_1_A14",
+      "name": "A14, ДРТ 2022",
+      "type": "answer_choice",
+      "ids_chapter": [
+        "4_normal_1"
+      ],
+      "condition": "Укажите номер верного утверждения.<br /> 1) <MathRenderer formula='-\\frac{13}{17} < -\\frac{13}{18}' />; <br />2) <MathRenderer formula='\\log_{125} 5 = -3' />; <br />3) <MathRenderer formula='-\\frac{15}{23} < -\\frac{16}{23}' />; <br />4) 0,425 < 0,4051; <br />5) <MathRenderer formula='3^{-2} = -9' />.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": "1",
+      "solution": "в разработке",
+      "id": "c35e"
+    },
+    {
+      "id_year": "drt_2022_var_1_A15",
+      "name": "A15, ДРТ 2022",
+      "type": "answer_choice",
+      "ids_chapter": [
+        "7_normal_1"
+      ],
+      "condition": "Плоскость, удаленная от центра сферы на <MathRenderer formula='12\\sqrt{3}' />, пересекает ее по окружности длиной <MathRenderer formula='10\\sqrt{3}\\pi'   />. Найдите площадь сферы.",
+      "options": [
+        "1014π",
+        "432π",
+        "676π",
+        "3042π",
+        "2028π"
+      ],
+      "answer": "2028π",
+      "solution": "в разработке",
+      "id": "3360"
+    },
+    {
+      "id_year": "drt_2022_var_1_A16",
+      "name": "A16, ДРТ 2022",
+      "type": "multiple_choice",
+      "ids_chapter": [
+        "3_normal_1"
+      ],
+      "condition": "Укажите номера функций, точка минимума которых равна 2.<br /> 1) <MathRenderer formula='f(x) = \\frac{x^2}{x-1}' />;<br />  2) <MathRenderer formula='f(x) = -x^2 + 4x' />;<br /> 3) <MathRenderer formula='f(x) = \\frac{1}{3}x^3 - 1,5x^2 + 2x + 16' />;<br /> 4) <MathRenderer formula='f(x) = \\frac{3}{4}x^4 - 6x^2' />;<br /> 5) <MathRenderer formula='f(x) = (2x + 5)(2 - 3x^2)' />.<br />",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": "134",
+      "solution": "в разработке",
+      "id": "1c0e"
+    },
+    {
+      "id_year": "drt_2022_var_1_A17",
+      "name": "A17, ДРТ 2022",
+      "type": "answer_choice",
+      "ids_chapter": [
+        "3_normal_1"
+      ],
+      "condition": "Найдите сумму корней уравнения <MathRenderer formula='\\frac{\\left(x+2\\right)\\left(3x^2 - 27x + 8\\right)}{x^2 - 4} = 0' />.",
+      "options": [
+        "-9",
+        "27",
+        "2<MathRenderer formula='\\frac{2}{3}' />",
+        "9",
+        "-2<MathRenderer formula='\\frac{2}{3}' />"
+      ],
+      "answer": "9",
+      "solution": "в разработке",
+      "id": "a4cb"
+    },
+    {
+      "id_year": "drt_2022_var_1_A18",
+      "name": "A18, ДРТ 2022",
+      "type": "answer_choice",
+      "ids_chapter": [
+        "7_normal_1"
+      ],
+      "condition": "Ребро основания правильной четырехугольной пирамиды равно 6, а площадь диагонального сечения равна <MathRenderer formula='12\\sqrt{2}' />. Найдите площадь полной поверхности пирамиды.",
+      "options": [
+        "48",
+        "96",
+        "72",
+        "108",
+        "54"
+      ],
+      "answer": "96",
+      "solution": "в разработке",
+      "id": "a29a"
+    },
+    {
+      "id_year": "drt_2022_var_1_B1",
+      "name": "B1, ДРТ 2022",
+      "type": "answer_inpute",
+      "ids_chapter": [
+        "6_hard_1"
+      ],
+      "condition": "Выберите три верных утверждения. <br /><table style={{ borderCollapse: 'collapse', margin: '10px 0' }}> <tbody> <tr><td>1) Точка, симметричная точке A(−3;5) относительно точки B(0;1), имеет координаты (5;−5)</td></tr> <tr><td>2) Точка, симметричная точке A(−3;5) относительно оси ординат Oy, имеет координаты (3;5)</td></tr> <tr><td>3) Точка, симметричная точке A(−3;5) относительно начала координат, имеет координаты (3;−5)</td></tr> <tr><td>4) Точка, симметричная точке A(−3;5) относительно прямой y = 2, имеет координаты (−3;−1)</td></tr> <tr><td>5) Точка, симметричная точке A(−3;5) относительно прямой x = 1, имеет координаты (−3;−3)</td></tr>  <tr><td>6) Точка, симметричная точке A(−3;5) относительно оси абсцисс Ox, имеет координаты (3;−5)</td></tr> </tbody></table> Ответ запишите цифрами (порядок записи цифр не имеет значения). Например: 125.",
+      "options": null,
+      "answer": "135",
+      "solution": "в разработке",
+      "id": "a561"
+    },
+    {
+      "id_year": "drt_2022_var_1_B2",
+      "name": "B2, ДРТ 2022",
+      "type": "answer_inpute",
+      "ids_chapter": [
+        "6_hard_1"
+      ],
+      "condition": "Длины средних линий треугольника равны 4, 5 и 6. Для начала каждого из предложений А–В подберите его окончание 1–6 так, чтобы получилось верное утверждение.<br /><table style=\"border-collapse: collapse; width: 100%; border: 1px solid #aaa;\"> <thead> <tr><th style=\"border: 1px solid #aaa; padding: 6px;\">Начало предложения</th><th style=\"border: 1px solid #aaa; padding: 6px;\">Окончание предложения</th></tr> </thead><tbody> <tr><td style=\"border: 1px solid #aaa; padding: 6px;\">А) Длина наибольшей стороны треугольника равна ... <br /> Б) Косинус наибольшего угла треугольника равен ... <br /> В) Радиус окружности, описанной около треугольника, равен ...</td><td style=\"border: 1px solid #aaa; padding: 6px;\">1) <MathRenderer formula='\\frac{1}{12}' />  <br /> 2) 12 <br /> 3) <MathRenderer formula='\\frac{32\\sqrt{7}}{7}' /> <br /> 4) 15 <br />  5) <MathRenderer formula='\\frac{16\\sqrt{7}}{7}' /> <br /> 6) <MathRenderer formula='\\frac{1}{8}' /></td></tr> </tbody> </table> Ответ запишите в виде сочетания букв и цифр, соблюдая алфавитную последовательность букв левого столбца. Например: А1Б1В4.",
+      "options": null,
+      "answer": "135",
+      "solution": "в разработке",
+      "id": "7ff8"
+    },
+    {
+      "id_year": "drt_2022_var_1_B3",
+      "name": "B3, ДРТ 2022",
+      "type": "answer_inpute",
+      "ids_chapter": [
+        "2_hard_1"
+      ],
+      "condition": "Для неравенства <MathRenderer formula='(x-5)(x+15) > 0' /> выберите три верных утверждения.<br /> 1) число 0 является решением неравенства<br /> 2) число 5 является наибольшим целым положительным решением неравенства<br /> 3) число -16 является наибольшим целым отрицательным решением неравенства<br />4) количество всех целых решений неравенства равно 19<br /> 5) неравенство верно при x ∈ [8;10]<br /> 6) количество всех целых решений неравенства, принадлежащих промежутку [-17;-14], равно 2<br /><span style={{ display: 'block', marginTop: 5 }}>Ответ запишите цифрами (порядок записи цифр не имеет значения). Например: 125.</span>",
+      "options": null,
+      "answer": "135",
+      "solution": "в разработке",
+      "id": "4671"
+    },
+    {
+      "id_year": "drt_2022_var_1_B4",
+      "name": "B4, ДРТ 2022",
+      "type": "answer_inpute",
+      "ids_chapter": [
+        "8_hard_1"
+      ],
+      "condition": "Сплав содержит 72% по массе олова, а также еще четыре других металла, массы которых равны между собой. Одним из этих металлов является цинк массой 63 г. Найдите массу сплава (в граммах).",
+      "options": null,
+      "answer": "135",
+      "solution": "в разработке",
+      "id": "7a34"
+    },
+    {
+      "id_year": "drt_2022_var_1_B5",
+      "name": "B5, ДРТ 2022",
+      "type": "answer_inpute",
+      "ids_chapter": [
+        "5_hard_1"
+      ],
+      "condition": "Найдите (в градусах) наименьший корень уравнения <MathRenderer formula='\\sqrt{3}\\sin x + \\cos x = 0' /> на промежутке [-270°; -20°].",
+      "options": null,
+      "answer": "135",
+      "solution": "в разработке",
+      "id": "d685"
+    },
+    {
+      "id_year": "drt_2022_var_1_B6",
+      "name": "B6, ДРТ 2022",
+      "type": "answer_inpute",
+      "ids_chapter": [
+        "7_hard_1"
+      ],
+      "condition": "Образующая конуса длиной 6 наклонена к плоскости основания под углом φ, равным <MathRenderer formula='\\arccos \\frac{\\sqrt{7}}{3}' />. Найдите объем V цилиндра, у которого радиус основания и высота равны соответственно радиусу основания и высоте данного конуса. В ответ запишите значение выражения <MathRenderer formula='V \\cdot \\frac{\\sqrt{2}}{2\\pi}' />.",
+      "options": null,
+      "answer": "135",
+      "solution": "в разработке",
+      "id": "9417"
+    },
+    {
+      "id_year": "drt_2022_var_1_B7",
+      "name": "B7, ДРТ 2022",
+      "type": "answer_inpute",
+      "ids_chapter": [
+        "4_veryHard_1",
+        "5_veryHard_1"
+      ],
+      "condition": "Найдите значение выражения <MathRenderer formula='51\\sqrt{3} \\ctg(\\arccos(-\\cos(\\frac{-5\\pi}{6})))' />",
+      "options": null,
+      "answer": "135",
+      "solution": "в разработке",
+      "id": "3290"
+    },
+    {
+      "id_year": "drt_2022_var_1_B8",
+      "name": "B8, ДРТ 2022",
+      "type": "answer_inpute",
+      "ids_chapter": [
+        "4_veryHard_1",
+        "5_veryHard_1"
+      ],
+      "condition": "Найдите произведение наименьшего целого решения на количество всех целых решений неравенства <MathRenderer formula='3^{x^2} + 243 > 2^{1-x^2} \\cdot 6^{x^2}' />.",
+      "options": null,
+      "answer": "135",
+      "solution": "в разработке",
+      "id": "65ff"
+    },
+    {
+      "id_year": "drt_2022_var_1_B9",
+      "name": "B9, ДРТ 2022",
+      "type": "answer_inpute",
+      "ids_chapter": [
+        "2_veryHard_1"
+      ],
+      "condition": "Найдите сумму корней (корень, если он единственный) уравнения <MathRenderer formula='\\sqrt[6]{x^2 - 2x - 8} - \\sqrt[6]{6x + 1} = 0' />.",
+      "options": null,
+      "answer": "135",
+      "solution": "в разработке",
+      "id": "2d46"
+    },
+    {
+      "id_year": "drt_2022_var_1_B10",
+      "name": "B10, ДРТ 2022",
+      "type": "answer_inpute",
+      "ids_chapter": [
+        "6_veryHard_1"
+      ],
+      "condition": "Длина стороны AB параллелограмма ABCD равна длине его диагонали BD. Описанная около треугольника ABD окружность делит большую диагональ на отрезки AM=84, MC=16. Найдите площадь параллелограмма ABCD.",
+      "options": null,
+      "answer": "135",
+      "solution": "в разработке",
+      "id": "2f2f"
+    },
+    {
+      "id_year": "drt_2022_var_1_B11",
+      "name": "B11, ДРТ 2022",
+      "type": "answer_inpute",
+      "ids_chapter": [
+        "2_veryHard_1"
+      ],
+      "condition": "Найдите произведение наименьшего целого решения на количество всех целых решений неравенства <MathRenderer formula='\\log_{(\\sqrt{10}-3)}\\frac{x^2 + 4x + 4}{x + 14} \\ge 0' />.",
+      "options": null,
+      "answer": "135",
+      "solution": "в разработке",
+      "id": "48a8"
+    },
+    {
+      "id_year": "drt_2022_var_1_B12",
+      "name": "B12, ДРТ 2022",
+      "type": "answer_inpute",
+      "ids_chapter": [
+        "7_veryHard_1"
+      ],
+      "condition": "Основанием прямой призмы ABCA₁B₁C₁ с высотой, равной <MathRenderer formula='3\\sqrt{3}' />, является прямоугольный треугольник ABC (∠B = 90°), у которого AC = <MathRenderer formula='6\\sqrt{3}' />, ∠ACB = 30°. Найдите значение <MathRenderer formula='\\frac{24}{\\sqrt{\\operatorname{tg}^2 \\alpha}}' />, где α – угол между диагональю BC₁ боковой грани BB₁C₁C и плоскостью AA₁C₁.",
+      "options": null,
+      "answer": "135",
+      "solution": "в разработке",
+      "id": "c907"
+    },
+    {
+      "id_year": "drt_2022_var_1_B13",
+      "name": "B13, ДРТ 2022",
+      "type": "answer_inpute",
+      "ids_chapter": [
+        "8_veryHard_1"
+      ],
+      "condition": "Два тела одновременно начали прямолинейное движение навстречу друг другу. Одно из них проходит в первую минуту 4 м, а в каждую последующую проходит на 2 м больше, чем в предыдущую. Другое тело проходит в первую минуту 37 м, а в каждую последующую проходит на 3 м меньше, чем в предыдущую. Через сколько минут эти тела встретятся, если первоначальное расстояние между ними было равно 426 м?",
+      "options": null,
+      "answer": "135",
+      "solution": "в разработке",
+      "id": "7c5f"
+    },
+    {
+      "id_year": "drt_2022_var_1_B14",
+      "name": "B14, ДРТ 2022",
+      "type": "answer_inpute",
+      "ids_chapter": [
+        "7_hard_1"
+      ],
+      "condition": "Основанием пирамиды SABCD является равнобедренная трапеция ABCD (AD ∥ BC), у которой AB = <MathRenderer formula='6\\sqrt{2}' />, ∠BAD = 45°. Вершина S пирамиды SABCD удалена на расстояние 9 от каждой из прямых AB, BC, CD и AD. Через середину высоты пирамиды SABCD параллельно ее основанию проведена секущая плоскость, которая делит пирамиду на две части. Найдите объем большей из частей.",
+      "options": null,
+      "answer": "135",
+      "solution": "в разработке",
+      "id": "4644"
+    },
